@@ -215,13 +215,13 @@
         },
         "pb": 407480,
         "streak": 13,
-        "matches": 9960,
-        "playtime": 6664962815,
+        "matches": 9961,
+        "playtime": 6665181382,
         "finished": 3442,
         "finishtime": 2468063061,
         "won": 4792,
-        "lost": 4516,
-        "forfeited": 414
+        "lost": 4517,
+        "forfeited": 415
     },
     "08476f5847fc4daeba74a2544fc9d65b": {
         "country": "us",
