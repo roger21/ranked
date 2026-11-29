@@ -1,5 +1,5 @@
 {
-    "date": 1795930201000,
+    "date": 1795930801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -16935,7 +16935,7 @@
             "uuid": "4cf401d7b9474756b06a653867d22fca",
             "stats": {
                 "rank": 5,
-                "elo": 2474,
+                "elo": 2469,
                 "top": 2504,
                 "points": 67,
                 "pb": 341507,
@@ -16951,6 +16951,20 @@
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1795930496000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2469,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1795418531000,
                     "type": "BURIED_TREASURE",
@@ -94232,20 +94246,6 @@
                     "time": 300019,
                     "forfeited": true,
                     "decayed": false
-                },
-                {
-                    "date": 1791610237000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "734a1c6118754829acc234135470152c",
-                    "elo": 2021,
-                    "change": -14,
-                    "oelo": 2213,
-                    "ochange": 14,
-                    "time": 514158,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -135160,20 +135160,6 @@
                     "oelo": 2025,
                     "ochange": -14,
                     "time": 492025,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791610237000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "de8e3203f8674303ad4a2baa55a15c87",
-                    "elo": 2213,
-                    "change": 14,
-                    "oelo": 2021,
-                    "ochange": -14,
-                    "time": 514158,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -178170,20 +178156,6 @@
                     "time": 492025,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1791610777000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "TREASURE",
-                    "result": "draw",
-                    "opponent": "8f3907ce068c433f8fbb39875bba20be",
-                    "elo": 2039,
-                    "change": -2,
-                    "oelo": 1867,
-                    "ochange": 2,
-                    "time": 707815,
-                    "forfeited": true,
-                    "decayed": false
                 }
             ]
         },
@@ -200702,20 +200674,6 @@
                     "oelo": 1708,
                     "ochange": 24,
                     "time": 610528,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791610569000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "c4f6f8c02c5b4eaa95bfad9bd9540e3d",
-                    "elo": 1785,
-                    "change": 20,
-                    "oelo": 1742,
-                    "ochange": -20,
-                    "time": 565654,
                     "forfeited": false,
                     "decayed": false
                 }
