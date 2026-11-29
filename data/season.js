@@ -1,5 +1,5 @@
 {
-    "date": 1795957801000,
+    "date": 1795958401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -16633,20 +16633,6 @@
                     "ochange": 27,
                     "time": 540310,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791638163000,
-                    "type": "SHIPWRECK",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "23e7466f0a1b4597bf89c17d53c4d0ae",
-                    "elo": 2034,
-                    "change": -19,
-                    "oelo": 2087,
-                    "ochange": 19,
-                    "time": 211046,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
@@ -34237,7 +34223,7 @@
             "uuid": "253b53d832ab4bafb5ee0308d5164ccf",
             "stats": {
                 "rank": 10,
-                "elo": 2425,
+                "elo": 2420,
                 "top": 2489,
                 "points": 93,
                 "pb": 365637,
@@ -34253,6 +34239,20 @@
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1795958277000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2420,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1795871874000,
                     "type": null,
