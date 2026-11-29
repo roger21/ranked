@@ -1,5 +1,5 @@
 {
-    "date": 1795954801000,
+    "date": 1795955401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -16689,20 +16689,6 @@
                     "ochange": 17,
                     "time": 544127,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1791635360000,
-                    "type": "VILLAGE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "7d320034571e405a9b6889104489a3c4",
-                    "elo": 2081,
-                    "change": 16,
-                    "oelo": 1944,
-                    "ochange": -16,
-                    "time": 578975,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -132894,20 +132880,6 @@
                     "time": 470579,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1791635360000,
-                    "type": "VILLAGE",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "553414a2c89b4d6b8c0ba5bd89284508",
-                    "elo": 1944,
-                    "change": -16,
-                    "oelo": 2081,
-                    "ochange": 16,
-                    "time": 578975,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -136134,20 +136106,6 @@
                     "oelo": 1999,
                     "ochange": 22,
                     "time": 577141,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791634849000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "e4cd494a4e0a423b9988618b86858c96",
-                    "elo": 2020,
-                    "change": -16,
-                    "oelo": 2160,
-                    "ochange": 16,
-                    "time": 855222,
                     "forfeited": false,
                     "decayed": false
                 }
