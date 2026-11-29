@@ -6673,13 +6673,13 @@
         },
         "pb": 445628,
         "streak": 16,
-        "matches": 8333,
-        "playtime": 4576913814,
+        "matches": 8334,
+        "playtime": 4577123967,
         "finished": 3117,
         "finishtime": 2040612995,
         "won": 4178,
-        "lost": 3895,
-        "forfeited": 2446
+        "lost": 3896,
+        "forfeited": 2447
     },
     "eb136e7e26124f8daa99e521da609135": {
         "country": "dk",
