@@ -1,5 +1,5 @@
 {
-    "date": 1795953001000,
+    "date": 1795953601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -16716,20 +16716,6 @@
                     "oelo": 1944,
                     "ochange": -16,
                     "time": 578975,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791633531000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "8393e90d9dd94a3eb838146a5ae5b724",
-                    "elo": 2065,
-                    "change": 19,
-                    "oelo": 2004,
-                    "ochange": -19,
-                    "time": 655726,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -130582,20 +130568,6 @@
                     "oelo": 2148,
                     "ochange": -26,
                     "time": 614788,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791633026000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "48d9df3377554043ba39a8500c7ad702",
-                    "elo": 2010,
-                    "change": -26,
-                    "oelo": 1906,
-                    "ochange": 26,
-                    "time": 712609,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -246082,20 +246054,6 @@
                     "oelo": 1703,
                     "ochange": 24,
                     "time": 560187,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791633247000,
-                    "type": "SHIPWRECK",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "70971dc2485347ca982d8cfbb4e73418",
-                    "elo": 1792,
-                    "change": 19,
-                    "oelo": 1726,
-                    "ochange": -19,
-                    "time": 577872,
                     "forfeited": false,
                     "decayed": false
                 }
