@@ -1,5 +1,5 @@
 {
-    "date": 1796017801000,
+    "date": 1796018401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -36401,22 +36401,36 @@
             "uuid": "253b53d832ab4bafb5ee0308d5164ccf",
             "stats": {
                 "rank": 11,
-                "elo": 2420,
+                "elo": 2430,
                 "top": 2489,
                 "points": 138,
                 "pb": 365637,
-                "current": 6,
+                "current": 7,
                 "streak": 12,
-                "matches": 731,
-                "playtime": 392646181,
+                "matches": 732,
+                "playtime": 392971240,
                 "finished": 377,
                 "finishtime": 211476928,
-                "won": 425,
+                "won": 426,
                 "lost": 290,
                 "forfeited": 29
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1796017858000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "1ad3ce1d756144e2b967299789c28030",
+                    "elo": 2430,
+                    "change": 10,
+                    "oelo": 2115,
+                    "ochange": -10,
+                    "time": 325059,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1795958277000,
                     "type": null,
@@ -197800,20 +197814,6 @@
                     "oelo": 2045,
                     "ochange": 23,
                     "time": 548069,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791697802000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "d10be6f072a34e069882ae04bfe60c98",
-                    "elo": 2098,
-                    "change": 15,
-                    "oelo": 1917,
-                    "ochange": -15,
-                    "time": 625879,
                     "forfeited": false,
                     "decayed": false
                 }
