@@ -1,5 +1,5 @@
 {
-    "date": 1796032801000,
+    "date": 1796033401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -16184,20 +16184,6 @@
                     "oelo": 1860,
                     "ochange": -16,
                     "time": 538460,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791713268000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "734a1c6118754829acc234135470152c",
-                    "elo": 1999,
-                    "change": 25,
-                    "oelo": 2087,
-                    "ochange": -25,
-                    "time": 547642,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -197170,20 +197156,6 @@
                     "oelo": 2067,
                     "ochange": 22,
                     "time": 573046,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791713268000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "553414a2c89b4d6b8c0ba5bd89284508",
-                    "elo": 2087,
-                    "change": -25,
-                    "oelo": 1999,
-                    "ochange": 25,
-                    "time": 547642,
                     "forfeited": false,
                     "decayed": false
                 }
