@@ -2297,13 +2297,13 @@
         },
         "pb": 399681,
         "streak": 12,
-        "matches": 11672,
-        "playtime": 6875049983,
+        "matches": 11673,
+        "playtime": 6875370522,
         "finished": 4293,
         "finishtime": 2796415868,
         "won": 5559,
-        "lost": 5346,
-        "forfeited": 1609
+        "lost": 5347,
+        "forfeited": 1610
     },
     "529c478ae270415ba12044771a99249a": {
         "country": "in",
