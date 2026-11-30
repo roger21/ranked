@@ -1,5 +1,5 @@
 {
-    "date": 1796030401000,
+    "date": 1796031001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -140452,20 +140452,6 @@
                     "oelo": 2018,
                     "ochange": 26,
                     "time": 639213,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791710551000,
-                    "type": "VILLAGE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "a00913f1079c4b0c9d68d32f57dfbe73",
-                    "elo": 2148,
-                    "change": 16,
-                    "oelo": 2007,
-                    "ochange": -16,
-                    "time": 613913,
                     "forfeited": false,
                     "decayed": false
                 }
