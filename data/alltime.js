@@ -1987,12 +1987,12 @@
         },
         "pb": 438592,
         "streak": 12,
-        "matches": 6302,
-        "playtime": 4065708433,
+        "matches": 6303,
+        "playtime": 4066316528,
         "finished": 1936,
         "finishtime": 1444008076,
         "won": 2878,
-        "lost": 2794,
+        "lost": 2795,
         "forfeited": 931
     },
     "45d3cb7f934547e0ac9b4433dea16d39": {
@@ -2337,12 +2337,12 @@
         },
         "pb": 399681,
         "streak": 12,
-        "matches": 11684,
-        "playtime": 6881773268,
+        "matches": 11685,
+        "playtime": 6882412218,
         "finished": 4298,
         "finishtime": 2799714401,
         "won": 5566,
-        "lost": 5351,
+        "lost": 5352,
         "forfeited": 1611
     },
     "529c478ae270415ba12044771a99249a": {
@@ -3359,13 +3359,13 @@
         },
         "pb": 374021,
         "streak": 14,
-        "matches": 13781,
-        "playtime": 7487078666,
+        "matches": 13782,
+        "playtime": 7487433925,
         "finished": 4901,
         "finishtime": 2897088828,
         "won": 6385,
-        "lost": 6098,
-        "forfeited": 3126
+        "lost": 6099,
+        "forfeited": 3127
     },
     "7b5563464fdf4757905e681040791ac0": {
         "country": "cn",
@@ -4545,11 +4545,11 @@
         },
         "pb": 417448,
         "streak": 24,
-        "matches": 10778,
-        "playtime": 6534834892,
+        "matches": 10779,
+        "playtime": 6535190151,
         "finished": 3708,
         "finishtime": 2592545494,
-        "won": 5285,
+        "won": 5286,
         "lost": 4999,
         "forfeited": 1850
     },
@@ -5323,13 +5323,13 @@
         },
         "pb": 379795,
         "streak": 12,
-        "matches": 5630,
-        "playtime": 3348535334,
+        "matches": 5631,
+        "playtime": 3349072288,
         "finished": 2347,
         "finishtime": 1560134155,
         "won": 2995,
-        "lost": 2539,
-        "forfeited": 761
+        "lost": 2540,
+        "forfeited": 762
     },
     "ba8ca44d9ac044808f6ae745769b8ec5": {
         "country": null,
