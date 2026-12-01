@@ -1,5 +1,5 @@
 {
-    "date": 1796129401000,
+    "date": 1796130001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -156296,20 +156296,6 @@
                     "time": 563493,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1791809972000,
-                    "type": "VILLAGE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "8393e90d9dd94a3eb838146a5ae5b724",
-                    "elo": 2220,
-                    "change": 13,
-                    "oelo": 1979,
-                    "ochange": -13,
-                    "time": 653363,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -193354,20 +193340,6 @@
                     "time": 512413,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1791809499000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "99aa9e0e8034479a90259e244dfb9029",
-                    "elo": 1970,
-                    "change": -27,
-                    "oelo": 1825,
-                    "ochange": 27,
-                    "time": 281232,
-                    "forfeited": true,
-                    "decayed": false
                 }
             ]
         },
@@ -202934,20 +202906,6 @@
                     "result": "draw",
                     "opponent": null,
                     "elo": 2126,
-                    "change": -5,
-                    "oelo": 0,
-                    "ochange": 0,
-                    "time": 0,
-                    "forfeited": true,
-                    "decayed": true
-                },
-                {
-                    "date": 1791809919000,
-                    "type": null,
-                    "bastion": null,
-                    "result": "draw",
-                    "opponent": null,
-                    "elo": 2131,
                     "change": -5,
                     "oelo": 0,
                     "ochange": 0,
