@@ -69,12 +69,12 @@
         },
         "pb": 416164,
         "streak": 12,
-        "matches": 9630,
-        "playtime": 6196030290,
+        "matches": 9631,
+        "playtime": 6196675001,
         "finished": 3539,
         "finishtime": 2555768217,
         "won": 4817,
-        "lost": 4493,
+        "lost": 4494,
         "forfeited": 938
     },
     "0478fbcaf4da4cf983e1be6d6e11678c": {
@@ -2299,11 +2299,11 @@
         },
         "pb": 399681,
         "streak": 12,
-        "matches": 11726,
-        "playtime": 6903079159,
-        "finished": 4319,
-        "finishtime": 2811288826,
-        "won": 5592,
+        "matches": 11727,
+        "playtime": 6903670807,
+        "finished": 4320,
+        "finishtime": 2811880474,
+        "won": 5593,
         "lost": 5367,
         "forfeited": 1620
     },
@@ -3347,12 +3347,12 @@
         },
         "pb": 374021,
         "streak": 14,
-        "matches": 13858,
-        "playtime": 7526245312,
+        "matches": 13859,
+        "playtime": 7526836960,
         "finished": 4932,
         "finishtime": 2915204307,
         "won": 6420,
-        "lost": 6137,
+        "lost": 6138,
         "forfeited": 3148
     },
     "7b5563464fdf4757905e681040791ac0": {
@@ -4359,7 +4359,7 @@
             "9": 2618,
             "10": 2609,
             "11": 2539,
-            "12": 2532
+            "12": 2541
         },
         "points": {
             "1": 0,
@@ -4377,11 +4377,11 @@
         },
         "pb": 368221,
         "streak": 29,
-        "matches": 4785,
-        "playtime": 2732086296,
+        "matches": 4786,
+        "playtime": 2732296353,
         "finished": 2566,
         "finishtime": 1545945232,
-        "won": 2995,
+        "won": 2996,
         "lost": 1741,
         "forfeited": 112
     },
@@ -5233,13 +5233,13 @@
         },
         "pb": 395003,
         "streak": 14,
-        "matches": 10001,
-        "playtime": 6129204268,
+        "matches": 10002,
+        "playtime": 6129414325,
         "finished": 3436,
         "finishtime": 2421681460,
         "won": 4898,
-        "lost": 4662,
-        "forfeited": 1429
+        "lost": 4663,
+        "forfeited": 1430
     },
     "b5ae858c09384b79989ea305a4b5cedf": {
         "country": "ru",
