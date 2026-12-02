@@ -985,12 +985,12 @@
         },
         "pb": 428336,
         "streak": 14,
-        "matches": 5364,
-        "playtime": 3417229713,
+        "matches": 5365,
+        "playtime": 3417763295,
         "finished": 2072,
         "finishtime": 1467010580,
         "won": 2792,
-        "lost": 2461,
+        "lost": 2462,
         "forfeited": 331
     },
     "26c82339872246c489bf285760ca1af3": {
@@ -2225,7 +2225,7 @@
             "9": 2355,
             "10": 2592,
             "11": 2552,
-            "12": 2525
+            "12": 2544
         },
         "points": {
             "1": 0,
@@ -2243,11 +2243,11 @@
         },
         "pb": 341507,
         "streak": 13,
-        "matches": 5766,
-        "playtime": 3161922561,
+        "matches": 5767,
+        "playtime": 3162218688,
         "finished": 2616,
         "finishtime": 1596202422,
-        "won": 3164,
+        "won": 3165,
         "lost": 2453,
         "forfeited": 1160
     },
@@ -2353,13 +2353,13 @@
         },
         "pb": 391295,
         "streak": 16,
-        "matches": 7585,
-        "playtime": 4551108278,
+        "matches": 7586,
+        "playtime": 4551404405,
         "finished": 3476,
         "finishtime": 2240346977,
         "won": 4207,
-        "lost": 3248,
-        "forfeited": 674
+        "lost": 3249,
+        "forfeited": 675
     },
     "554b53dfe17f43bdb792e1f5069c2887": {
         "country": "jp",
