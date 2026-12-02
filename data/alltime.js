@@ -3295,12 +3295,12 @@
         },
         "pb": 374021,
         "streak": 14,
-        "matches": 13806,
-        "playtime": 7499784322,
+        "matches": 13807,
+        "playtime": 7500574168,
         "finished": 4908,
         "finishtime": 2901349754,
         "won": 6395,
-        "lost": 6113,
+        "lost": 6114,
         "forfeited": 3133
     },
     "7b5563464fdf4757905e681040791ac0": {
