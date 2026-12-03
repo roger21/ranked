@@ -1,5 +1,5 @@
 {
-    "date": 1796266201000,
+    "date": 1796266801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -81894,20 +81894,6 @@
                     "time": 579390,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1791946247000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "5420d58a1cb9411991809d4d7e7edd72",
-                    "elo": 1688,
-                    "change": 23,
-                    "oelo": 1711,
-                    "ochange": -23,
-                    "time": 626051,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -110763,22 +110749,36 @@
             "uuid": "0562802e736e47c581b2ef095e2ed067",
             "stats": {
                 "rank": 33,
-                "elo": 2285,
+                "elo": 2301,
                 "top": 2418,
                 "points": 39,
                 "pb": 385540,
-                "current": 1,
+                "current": 2,
                 "streak": 10,
-                "matches": 1761,
-                "playtime": 931726143,
-                "finished": 800,
-                "finishtime": 468265489,
-                "won": 921,
+                "matches": 1762,
+                "playtime": 932317317,
+                "finished": 801,
+                "finishtime": 468856663,
+                "won": 922,
                 "lost": 823,
                 "forfeited": 315
             },
             "country": "br",
             "matches": [
+                {
+                    "date": 1796266797000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "373fddb563124e13b043ea9c571595cd",
+                    "elo": 2301,
+                    "change": 16,
+                    "oelo": 2148,
+                    "ochange": -16,
+                    "time": 591174,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796266096000,
                     "type": "BURIED_TREASURE",
@@ -124112,7 +124112,7 @@
         {
             "uuid": "734a1c6118754829acc234135470152c",
             "stats": {
-                "rank": 33,
+                "rank": 34,
                 "elo": 2285,
                 "top": 2359,
                 "points": 28,
