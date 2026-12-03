@@ -1,5 +1,5 @@
 {
-    "date": 1796264401000,
+    "date": 1796265001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -81907,20 +81907,6 @@
                     "ochange": -23,
                     "time": 626051,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1791944884000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "draw",
-                    "opponent": "795b296b18ec4a86b823c377f6ae3e3a",
-                    "elo": 1665,
-                    "change": -1,
-                    "oelo": 1623,
-                    "ochange": 1,
-                    "time": 891915,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
@@ -194685,14 +194671,14 @@
             "uuid": "3fa40d15dadb46368aa72bc4827dae73",
             "stats": {
                 "rank": 46,
-                "elo": 2209,
+                "elo": 2208,
                 "top": 2343,
                 "points": 48,
                 "pb": 395739,
                 "current": 0,
                 "streak": 11,
-                "matches": 966,
-                "playtime": 563904087,
+                "matches": 967,
+                "playtime": 564614544,
                 "finished": 464,
                 "finishtime": 274617277,
                 "won": 507,
@@ -194701,6 +194687,20 @@
             },
             "country": "us",
             "matches": [
+                {
+                    "date": 1796264832000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "STABLES",
+                    "result": "draw",
+                    "opponent": "4525d86dfeec4ec1b387f7751a532e46",
+                    "elo": 2208,
+                    "change": -1,
+                    "oelo": 2165,
+                    "ochange": 1,
+                    "time": 710457,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1796263679000,
                     "type": "RUINED_PORTAL",
