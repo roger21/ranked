@@ -1,5 +1,5 @@
 {
-    "date": 1796267401000,
+    "date": 1796268001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -81852,20 +81852,6 @@
                     "time": 816527,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1791947431000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "410e5776b03a424d8740557bac2d9014",
-                    "elo": 1711,
-                    "change": 23,
-                    "oelo": 1744,
-                    "ochange": -23,
-                    "time": 579390,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -83756,7 +83742,7 @@
         {
             "uuid": "25349f93cf194f3baeee93d024eccc21",
             "stats": {
-                "rank": 26,
+                "rank": 27,
                 "elo": 2314,
                 "top": 2339,
                 "points": 56,
@@ -85262,7 +85248,7 @@
         {
             "uuid": "92b63a39b36a445fa94c77ae212dcea3",
             "stats": {
-                "rank": 27,
+                "rank": 28,
                 "elo": 2308,
                 "top": 2423,
                 "points": 84,
@@ -89666,7 +89652,7 @@
         {
             "uuid": "de8e3203f8674303ad4a2baa55a15c87",
             "stats": {
-                "rank": 27,
+                "rank": 28,
                 "elo": 2308,
                 "top": 2328,
                 "points": 33,
@@ -92194,7 +92180,7 @@
         {
             "uuid": "ea2b3799645743df906350b7110d21e7",
             "stats": {
-                "rank": 29,
+                "rank": 30,
                 "elo": 2307,
                 "top": 2320,
                 "points": 35,
@@ -95142,7 +95128,7 @@
         {
             "uuid": "0d0f007a376a462299bf23f2f713b0e5",
             "stats": {
-                "rank": 30,
+                "rank": 31,
                 "elo": 2303,
                 "top": 2503,
                 "points": 38,
@@ -98650,7 +98636,7 @@
         {
             "uuid": "bbd1dbd2f3ed4c43b62fc7572229ee61",
             "stats": {
-                "rank": 30,
+                "rank": 31,
                 "elo": 2303,
                 "top": 2460,
                 "points": 58,
@@ -104622,7 +104608,7 @@
         {
             "uuid": "b140bbd0317d4eba89d34288f1b8f0c7",
             "stats": {
-                "rank": 30,
+                "rank": 31,
                 "elo": 2303,
                 "top": 2336,
                 "points": 60,
@@ -110720,23 +110706,37 @@
         {
             "uuid": "0562802e736e47c581b2ef095e2ed067",
             "stats": {
-                "rank": 33,
-                "elo": 2301,
+                "rank": 25,
+                "elo": 2317,
                 "top": 2418,
                 "points": 39,
                 "pb": 385540,
-                "current": 2,
+                "current": 3,
                 "streak": 10,
-                "matches": 1762,
-                "playtime": 932317317,
-                "finished": 801,
-                "finishtime": 468856663,
-                "won": 922,
+                "matches": 1763,
+                "playtime": 932846107,
+                "finished": 802,
+                "finishtime": 469385453,
+                "won": 923,
                 "lost": 823,
                 "forfeited": 315
             },
             "country": "br",
             "matches": [
+                {
+                    "date": 1796268030000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "HOUSING",
+                    "result": "won",
+                    "opponent": "4525d86dfeec4ec1b387f7751a532e46",
+                    "elo": 2317,
+                    "change": 16,
+                    "oelo": 2168,
+                    "ochange": -16,
+                    "time": 528790,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796266797000,
                     "type": "DESERT_TEMPLE",
