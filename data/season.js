@@ -1,5 +1,5 @@
 {
-    "date": 1796379601000,
+    "date": 1796380201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -88504,20 +88504,6 @@
                     "time": 665035,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792060045000,
-                    "type": "SHIPWRECK",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "1aa5992daec345cd8fef8330336a2aa5",
-                    "elo": 1665,
-                    "change": 22,
-                    "oelo": 1667,
-                    "ochange": -22,
-                    "time": 641198,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -155792,23 +155778,37 @@
         {
             "uuid": "26c82339872246c489bf285760ca1af3",
             "stats": {
-                "rank": 39,
-                "elo": 2254,
+                "rank": 42,
+                "elo": 2239,
                 "top": 2254,
                 "points": 17,
                 "pb": 426014,
-                "current": 3,
+                "current": 0,
                 "streak": 9,
-                "matches": 144,
-                "playtime": 84592557,
+                "matches": 145,
+                "playtime": 85267963,
                 "finished": 87,
                 "finishtime": 51846765,
                 "won": 93,
-                "lost": 50,
+                "lost": 51,
                 "forfeited": 0
             },
             "country": "cx",
             "matches": [
+                {
+                    "date": 1796380257000,
+                    "type": "VILLAGE",
+                    "bastion": "TREASURE",
+                    "result": "lost",
+                    "opponent": "553414a2c89b4d6b8c0ba5bd89284508",
+                    "elo": 2239,
+                    "change": -15,
+                    "oelo": 2415,
+                    "ochange": 15,
+                    "time": 675406,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796288561000,
                     "type": "VILLAGE",
@@ -156724,7 +156724,7 @@
         {
             "uuid": "eb136e7e26124f8daa99e521da609135",
             "stats": {
-                "rank": 40,
+                "rank": 39,
                 "elo": 2245,
                 "top": 2360,
                 "points": 65,
@@ -164110,7 +164110,7 @@
         {
             "uuid": "070d5851c46a4a2da91e6ddfdb741d7f",
             "stats": {
-                "rank": 41,
+                "rank": 40,
                 "elo": 2244,
                 "top": 2381,
                 "points": 38,
@@ -171706,7 +171706,7 @@
         {
             "uuid": "cbc4685f701c49319fb424430604b553",
             "stats": {
-                "rank": 42,
+                "rank": 41,
                 "elo": 2243,
                 "top": 2375,
                 "points": 48,
