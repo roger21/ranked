@@ -1,5 +1,5 @@
 {
-    "date": 1796395201000,
+    "date": 1796395801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -54368,20 +54368,6 @@
                     "time": 512426,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792075430000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "b140bbd0317d4eba89d34288f1b8f0c7",
-                    "elo": 2184,
-                    "change": 19,
-                    "oelo": 2120,
-                    "ochange": -19,
-                    "time": 255915,
-                    "forfeited": true,
-                    "decayed": false
                 }
             ]
         },
@@ -80241,20 +80227,6 @@
                     "ochange": 22,
                     "time": 455030,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792075430000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "bbd1dbd2f3ed4c43b62fc7572229ee61",
-                    "elo": 2120,
-                    "change": -19,
-                    "oelo": 2184,
-                    "ochange": 19,
-                    "time": 255915,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
@@ -133174,23 +133146,37 @@
         {
             "uuid": "0562802e736e47c581b2ef095e2ed067",
             "stats": {
-                "rank": 38,
-                "elo": 2267,
+                "rank": 41,
+                "elo": 2243,
                 "top": 2418,
                 "points": 39,
                 "pb": 385540,
                 "current": 0,
                 "streak": 10,
-                "matches": 1808,
-                "playtime": 957627366,
+                "matches": 1809,
+                "playtime": 958160398,
                 "finished": 822,
                 "finishtime": 481340172,
                 "won": 947,
-                "lost": 843,
+                "lost": 844,
                 "forfeited": 318
             },
             "country": "br",
             "matches": [
+                {
+                    "date": 1796395803000,
+                    "type": "SHIPWRECK",
+                    "bastion": "BRIDGE",
+                    "result": "lost",
+                    "opponent": "9589914cf31a420bbcb07cd0768eec28",
+                    "elo": 2243,
+                    "change": -24,
+                    "oelo": 2191,
+                    "ochange": 24,
+                    "time": 533032,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796394862000,
                     "type": "SHIPWRECK",
@@ -146790,7 +146776,7 @@
         {
             "uuid": "a888602136ee48208516c4f7960ba997",
             "stats": {
-                "rank": 39,
+                "rank": 38,
                 "elo": 2255,
                 "top": 2255,
                 "points": 13,
@@ -156584,7 +156570,7 @@
         {
             "uuid": "eb136e7e26124f8daa99e521da609135",
             "stats": {
-                "rank": 40,
+                "rank": 39,
                 "elo": 2245,
                 "top": 2360,
                 "points": 65,
@@ -163970,7 +163956,7 @@
         {
             "uuid": "070d5851c46a4a2da91e6ddfdb741d7f",
             "stats": {
-                "rank": 41,
+                "rank": 40,
                 "elo": 2244,
                 "top": 2381,
                 "points": 38,
@@ -171454,7 +171440,7 @@
         {
             "uuid": "cbc4685f701c49319fb424430604b553",
             "stats": {
-                "rank": 42,
+                "rank": 41,
                 "elo": 2243,
                 "top": 2375,
                 "points": 48,
