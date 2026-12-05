@@ -1,5 +1,5 @@
 {
-    "date": 1796464801000,
+    "date": 1796465401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -71572,8 +71572,8 @@
         {
             "uuid": "aa5a894a4d5340f49683fdfd1ea9c523",
             "stats": {
-                "rank": 22,
-                "elo": 2327,
+                "rank": 27,
+                "elo": 2322,
                 "top": 2343,
                 "points": 90,
                 "pb": 417219,
@@ -71589,6 +71589,20 @@
             },
             "country": "no",
             "matches": [
+                {
+                    "date": 1796465412000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2322,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1795817381000,
                     "type": "BURIED_TREASURE",
@@ -72700,7 +72714,7 @@
         {
             "uuid": "7c92678742eb4e819f3122017697ae3d",
             "stats": {
-                "rank": 23,
+                "rank": 22,
                 "elo": 2325,
                 "top": 2440,
                 "points": 115,
@@ -74612,7 +74626,7 @@
         {
             "uuid": "b140bbd0317d4eba89d34288f1b8f0c7",
             "stats": {
-                "rank": 23,
+                "rank": 22,
                 "elo": 2325,
                 "top": 2336,
                 "points": 60,
@@ -80178,7 +80192,7 @@
         {
             "uuid": "64858295eb754646b03caead840391a2",
             "stats": {
-                "rank": 23,
+                "rank": 22,
                 "elo": 2325,
                 "top": 2325,
                 "points": 31,
@@ -83266,7 +83280,7 @@
         {
             "uuid": "0562802e736e47c581b2ef095e2ed067",
             "stats": {
-                "rank": 26,
+                "rank": 25,
                 "elo": 2323,
                 "top": 2418,
                 "points": 39,
@@ -97260,7 +97274,7 @@
         {
             "uuid": "253b53d832ab4bafb5ee0308d5164ccf",
             "stats": {
-                "rank": 26,
+                "rank": 25,
                 "elo": 2323,
                 "top": 2489,
                 "points": 138,
