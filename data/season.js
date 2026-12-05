@@ -1,5 +1,5 @@
 {
-    "date": 1796436001000,
+    "date": 1796436601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -147638,20 +147638,6 @@
                     "time": 551193,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792116402000,
-                    "type": "VILLAGE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "8f3907ce068c433f8fbb39875bba20be",
-                    "elo": 1974,
-                    "change": 16,
-                    "oelo": 1821,
-                    "ochange": -16,
-                    "time": 542801,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -163950,23 +163936,37 @@
         {
             "uuid": "939ddf85303441de901d60bfa4109318",
             "stats": {
-                "rank": 42,
-                "elo": 2232,
+                "rank": 47,
+                "elo": 2208,
                 "top": 2332,
                 "points": 19,
                 "pb": 406396,
                 "current": 0,
                 "streak": 9,
-                "matches": 673,
-                "playtime": 396379372,
+                "matches": 674,
+                "playtime": 397259950,
                 "finished": 302,
                 "finishtime": 180460251,
                 "won": 347,
-                "lost": 301,
+                "lost": 302,
                 "forfeited": 1
             },
             "country": "us",
             "matches": [
+                {
+                    "date": 1796436624000,
+                    "type": "VILLAGE",
+                    "bastion": "BRIDGE",
+                    "result": "lost",
+                    "opponent": "d0a684fdcbe445d5abb39990ae1cfc3a",
+                    "elo": 2208,
+                    "change": -24,
+                    "oelo": 2131,
+                    "ochange": 24,
+                    "time": 880578,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796435669000,
                     "type": "DESERT_TEMPLE",
@@ -167864,7 +167864,7 @@
         {
             "uuid": "8c7208adf2784bacb3715ab657cd80bd",
             "stats": {
-                "rank": 43,
+                "rank": 42,
                 "elo": 2223,
                 "top": 2304,
                 "points": 15,
@@ -172926,7 +172926,7 @@
         {
             "uuid": "734a1c6118754829acc234135470152c",
             "stats": {
-                "rank": 44,
+                "rank": 43,
                 "elo": 2219,
                 "top": 2359,
                 "points": 28,
@@ -179906,7 +179906,7 @@
         {
             "uuid": "6d004cbff8f148b598d4f6a720c239f1",
             "stats": {
-                "rank": 45,
+                "rank": 44,
                 "elo": 2218,
                 "top": 2286,
                 "points": 11,
@@ -187432,7 +187432,7 @@
         {
             "uuid": "3fa40d15dadb46368aa72bc4827dae73",
             "stats": {
-                "rank": 46,
+                "rank": 45,
                 "elo": 2211,
                 "top": 2343,
                 "points": 48,
@@ -192928,7 +192928,7 @@
         {
             "uuid": "afee11f6ce2f4c6ab25a3b011127e71d",
             "stats": {
-                "rank": 46,
+                "rank": 45,
                 "elo": 2211,
                 "top": 2211,
                 "points": 15,
