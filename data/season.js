@@ -1,26 +1,40 @@
 {
-    "date": 1796472001000,
+    "date": 1796472601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
             "stats": {
                 "rank": 1,
-                "elo": 2688,
+                "elo": 2693,
                 "top": 2711,
                 "points": 0,
                 "pb": 343522,
-                "current": 2,
+                "current": 3,
                 "streak": 25,
-                "matches": 520,
-                "playtime": 267084316,
+                "matches": 521,
+                "playtime": 267622218,
                 "finished": 384,
                 "finishtime": 200958421,
-                "won": 420,
+                "won": 421,
                 "lost": 99,
                 "forfeited": 0
             },
             "country": "gb",
             "matches": [
+                {
+                    "date": 1796472199000,
+                    "type": "VILLAGE",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "f2800b7dd2ab410aa6145340afcac8ab",
+                    "elo": 2693,
+                    "change": 5,
+                    "oelo": 2136,
+                    "ochange": -5,
+                    "time": 537902,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1796263679000,
                     "type": "RUINED_PORTAL",
@@ -28774,20 +28788,6 @@
                     "oelo": 2082,
                     "ochange": -17,
                     "time": 636946,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792152391000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "5ee577fdc1af45d3a6fb3e086cc293fb",
-                    "elo": 2187,
-                    "change": 17,
-                    "oelo": 2070,
-                    "ochange": -17,
-                    "time": 509335,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -71243,20 +71243,6 @@
                     "ochange": -15,
                     "time": 218100,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1792152391000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "bc80af38933f4ae19b0494681a54422b",
-                    "elo": 2070,
-                    "change": -17,
-                    "oelo": 2187,
-                    "ochange": 17,
-                    "time": 509335,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -121217,14 +121203,14 @@
             "uuid": "ea2b3799645743df906350b7110d21e7",
             "stats": {
                 "rank": 36,
-                "elo": 2260,
+                "elo": 2259,
                 "top": 2340,
                 "points": 35,
                 "pb": 364881,
                 "current": 1,
                 "streak": 8,
-                "matches": 348,
-                "playtime": 195457032,
+                "matches": 349,
+                "playtime": 196138888,
                 "finished": 171,
                 "finishtime": 97096709,
                 "won": 191,
@@ -121233,6 +121219,20 @@
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1796472257000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "TREASURE",
+                    "result": "draw",
+                    "opponent": "f8fae1e017c442fd82d4817ab813ad1b",
+                    "elo": 2259,
+                    "change": -1,
+                    "oelo": 2193,
+                    "ochange": 1,
+                    "time": 681856,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1796469813000,
                     "type": "RUINED_PORTAL",
