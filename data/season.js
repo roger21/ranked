@@ -1,5 +1,5 @@
 {
-    "date": 1796589601000,
+    "date": 1796590201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -54641,22 +54641,36 @@
             "uuid": "41d79a18ef5540d6bb3d68634f06a3b1",
             "stats": {
                 "rank": 16,
-                "elo": 2371,
+                "elo": 2380,
                 "top": 2454,
                 "points": 105,
-                "pb": 417822,
-                "current": 2,
+                "pb": 405424,
+                "current": 3,
                 "streak": 9,
-                "matches": 502,
-                "playtime": 281280193,
-                "finished": 254,
-                "finishtime": 143678916,
-                "won": 280,
+                "matches": 503,
+                "playtime": 281685617,
+                "finished": 255,
+                "finishtime": 144084340,
+                "won": 281,
                 "lost": 201,
                 "forfeited": 0
             },
             "country": "pl",
             "matches": [
+                {
+                    "date": 1796589685000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "HOUSING",
+                    "result": "won",
+                    "opponent": "386d64c3631c4975b0e8b658357c417f",
+                    "elo": 2380,
+                    "change": 9,
+                    "oelo": 2033,
+                    "ochange": -9,
+                    "time": 405424,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796588950000,
                     "type": "SHIPWRECK",
@@ -59114,7 +59128,7 @@
         {
             "uuid": "7665f76f431b41c6b321bea16aff913b",
             "stats": {
-                "rank": 16,
+                "rank": 17,
                 "elo": 2371,
                 "top": 2518,
                 "points": 115,
