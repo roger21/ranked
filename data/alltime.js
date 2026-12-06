@@ -3621,13 +3621,13 @@
         },
         "pb": 444127,
         "streak": 10,
-        "matches": 5983,
-        "playtime": 3975594499,
+        "matches": 5984,
+        "playtime": 3976090179,
         "finished": 1869,
         "finishtime": 1470051106,
         "won": 2927,
-        "lost": 2770,
-        "forfeited": 839
+        "lost": 2771,
+        "forfeited": 840
     },
     "8393e90d9dd94a3eb838146a5ae5b724": {
         "country": "jp",
