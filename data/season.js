@@ -1,5 +1,5 @@
 {
-    "date": 1796570401000,
+    "date": 1796571001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -70220,7 +70220,7 @@
         {
             "uuid": "7c92678742eb4e819f3122017697ae3d",
             "stats": {
-                "rank": 21,
+                "rank": 22,
                 "elo": 2325,
                 "top": 2440,
                 "points": 115,
@@ -72028,27 +72028,13 @@
                     "time": 585517,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792250633000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "5ee577fdc1af45d3a6fb3e086cc293fb",
-                    "elo": 2335,
-                    "change": 13,
-                    "oelo": 2113,
-                    "ochange": -13,
-                    "time": 522285,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
         {
             "uuid": "253b53d832ab4bafb5ee0308d5164ccf",
             "stats": {
-                "rank": 22,
+                "rank": 23,
                 "elo": 2323,
                 "top": 2489,
                 "points": 138,
@@ -75430,7 +75416,7 @@
         {
             "uuid": "aa5a894a4d5340f49683fdfd1ea9c523",
             "stats": {
-                "rank": 23,
+                "rank": 24,
                 "elo": 2317,
                 "top": 2343,
                 "points": 90,
@@ -76586,7 +76572,7 @@
         {
             "uuid": "64858295eb754646b03caead840391a2",
             "stats": {
-                "rank": 23,
+                "rank": 24,
                 "elo": 2317,
                 "top": 2325,
                 "points": 31,
@@ -79702,7 +79688,7 @@
         {
             "uuid": "9649236873db4cb9b7bdc2dae693ed39",
             "stats": {
-                "rank": 23,
+                "rank": 24,
                 "elo": 2317,
                 "top": 2317,
                 "points": 29,
@@ -81376,7 +81362,7 @@
         {
             "uuid": "25349f93cf194f3baeee93d024eccc21",
             "stats": {
-                "rank": 26,
+                "rank": 27,
                 "elo": 2314,
                 "top": 2339,
                 "points": 56,
@@ -82658,23 +82644,37 @@
         {
             "uuid": "41d79a18ef5540d6bb3d68634f06a3b1",
             "stats": {
-                "rank": 26,
-                "elo": 2314,
+                "rank": 21,
+                "elo": 2330,
                 "top": 2454,
                 "points": 105,
                 "pb": 417822,
-                "current": 1,
+                "current": 2,
                 "streak": 9,
-                "matches": 484,
-                "playtime": 270101043,
-                "finished": 243,
-                "finishtime": 136737432,
-                "won": 269,
+                "matches": 485,
+                "playtime": 270723508,
+                "finished": 244,
+                "finishtime": 137359897,
+                "won": 270,
                 "lost": 194,
                 "forfeited": 0
             },
             "country": "pl",
             "matches": [
+                {
+                    "date": 1796571024000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "BRIDGE",
+                    "result": "won",
+                    "opponent": "ed0605bc88fa411f8f1d530323efd867",
+                    "elo": 2330,
+                    "change": 16,
+                    "oelo": 2182,
+                    "ochange": -16,
+                    "time": 622465,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796570341000,
                     "type": "VILLAGE",
@@ -117476,20 +117476,6 @@
                     "oelo": 1960,
                     "ochange": -15,
                     "time": 628204,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792250633000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "7c92678742eb4e819f3122017697ae3d",
-                    "elo": 2113,
-                    "change": -13,
-                    "oelo": 2335,
-                    "ochange": 13,
-                    "time": 522285,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -199146,23 +199132,37 @@
         {
             "uuid": "ed0605bc88fa411f8f1d530323efd867",
             "stats": {
-                "rank": 49,
-                "elo": 2198,
+                "rank": 53,
+                "elo": 2182,
                 "top": 2198,
                 "points": 4,
                 "pb": 418649,
-                "current": 5,
+                "current": 0,
                 "streak": 12,
-                "matches": 2057,
-                "playtime": 1203523411,
+                "matches": 2058,
+                "playtime": 1204145876,
                 "finished": 860,
                 "finishtime": 545347895,
                 "won": 992,
-                "lost": 975,
+                "lost": 976,
                 "forfeited": 178
             },
             "country": "in",
             "matches": [
+                {
+                    "date": 1796571024000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "BRIDGE",
+                    "result": "lost",
+                    "opponent": "41d79a18ef5540d6bb3d68634f06a3b1",
+                    "elo": 2182,
+                    "change": -16,
+                    "oelo": 2330,
+                    "ochange": 16,
+                    "time": 622465,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796570145000,
                     "type": "RUINED_PORTAL",
@@ -214344,7 +214344,7 @@
         {
             "uuid": "932c9d12f93544408c2e778bcbd01295",
             "stats": {
-                "rank": 50,
+                "rank": 49,
                 "elo": 2197,
                 "top": 2197,
                 "points": 8,
