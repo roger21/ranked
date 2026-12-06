@@ -1,5 +1,5 @@
 {
-    "date": 1796593201000,
+    "date": 1796593801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -10480,20 +10480,6 @@
                     "time": 553533,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792273420000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "253b53d832ab4bafb5ee0308d5164ccf",
-                    "elo": 2218,
-                    "change": 19,
-                    "oelo": 2146,
-                    "ochange": -19,
-                    "time": 431464,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -19714,20 +19700,6 @@
                     "oelo": 2166,
                     "ochange": 20,
                     "time": 457594,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792273610000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "e811fb301b1a41ea81c1f481ea93c3be",
-                    "elo": 2139,
-                    "change": 19,
-                    "oelo": 2082,
-                    "ochange": -19,
-                    "time": 612363,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -51264,20 +51236,6 @@
                     "oelo": 2233,
                     "ochange": 15,
                     "time": 553533,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792273610000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "a5d83ff042164ff1b862dedc118c1dae",
-                    "elo": 2082,
-                    "change": -19,
-                    "oelo": 2139,
-                    "ochange": 19,
-                    "time": 612363,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -84448,20 +84406,6 @@
                     "oelo": 2119,
                     "ochange": -20,
                     "time": 457594,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792273420000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "4cf401d7b9474756b06a653867d22fca",
-                    "elo": 2146,
-                    "change": -19,
-                    "oelo": 2218,
-                    "ochange": 19,
-                    "time": 431464,
                     "forfeited": false,
                     "decayed": false
                 }
