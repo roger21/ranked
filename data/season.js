@@ -1,5 +1,5 @@
 {
-    "date": 1796637601000,
+    "date": 1796638201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -31274,20 +31274,6 @@
                     "oelo": 2147,
                     "ochange": -17,
                     "time": 619498,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792317736000,
-                    "type": "SHIPWRECK",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "734a1c6118754829acc234135470152c",
-                    "elo": 2241,
-                    "change": 13,
-                    "oelo": 2022,
-                    "ochange": -13,
-                    "time": 541936,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -83560,8 +83546,8 @@
         {
             "uuid": "aa5a894a4d5340f49683fdfd1ea9c523",
             "stats": {
-                "rank": 26,
-                "elo": 2317,
+                "rank": 28,
+                "elo": 2312,
                 "top": 2343,
                 "points": 90,
                 "pb": 417219,
@@ -83577,6 +83563,20 @@
             },
             "country": "no",
             "matches": [
+                {
+                    "date": 1796638216000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2312,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796551813000,
                     "type": null,
@@ -86376,7 +86376,7 @@
         {
             "uuid": "25349f93cf194f3baeee93d024eccc21",
             "stats": {
-                "rank": 28,
+                "rank": 27,
                 "elo": 2314,
                 "top": 2339,
                 "points": 56,
