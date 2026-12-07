@@ -69,12 +69,12 @@
         },
         "pb": 416164,
         "streak": 12,
-        "matches": 9689,
-        "playtime": 6229558619,
+        "matches": 9690,
+        "playtime": 6230094234,
         "finished": 3559,
         "finishtime": 2568289072,
         "won": 4844,
-        "lost": 4524,
+        "lost": 4525,
         "forfeited": 941
     },
     "0478fbcaf4da4cf983e1be6d6e11678c": {
@@ -1202,7 +1202,7 @@
             "9": 2506,
             "10": 2552,
             "11": 2460,
-            "12": 2502
+            "12": 2511
         },
         "points": {
             "2": 0,
@@ -1219,11 +1219,11 @@
         },
         "pb": 369388,
         "streak": 14,
-        "matches": 7445,
-        "playtime": 4290737728,
-        "finished": 3264,
-        "finishtime": 2002956112,
-        "won": 3973,
+        "matches": 7446,
+        "playtime": 4291351045,
+        "finished": 3265,
+        "finishtime": 2003569429,
+        "won": 3974,
         "lost": 3137,
         "forfeited": 583
     },
@@ -2230,7 +2230,7 @@
             "9": 2129,
             "10": 2252,
             "11": 2227,
-            "12": 2258
+            "12": 2264
         },
         "points": {
             "6": 0,
@@ -2243,11 +2243,11 @@
         },
         "pb": 399681,
         "streak": 12,
-        "matches": 11778,
-        "playtime": 6930291475,
-        "finished": 4348,
-        "finishtime": 2827953310,
-        "won": 5623,
+        "matches": 11779,
+        "playtime": 6930741258,
+        "finished": 4349,
+        "finishtime": 2828403093,
+        "won": 5624,
         "lost": 5388,
         "forfeited": 1628
     },
@@ -5255,12 +5255,12 @@
         },
         "pb": 395003,
         "streak": 14,
-        "matches": 10031,
-        "playtime": 6144025272,
+        "matches": 10032,
+        "playtime": 6144475055,
         "finished": 3447,
         "finishtime": 2428167855,
         "won": 4913,
-        "lost": 4677,
+        "lost": 4678,
         "forfeited": 1435
     },
     "b5ae858c09384b79989ea305a4b5cedf": {
