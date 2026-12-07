@@ -1,5 +1,5 @@
 {
-    "date": 1796643601000,
+    "date": 1796644202000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -53934,20 +53934,6 @@
                     "time": 600752,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792323788000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "a888602136ee48208516c4f7960ba997",
-                    "elo": 2045,
-                    "change": 19,
-                    "oelo": 1981,
-                    "ochange": -19,
-                    "time": 634805,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -87547,7 +87533,7 @@
             "uuid": "92b63a39b36a445fa94c77ae212dcea3",
             "stats": {
                 "rank": 29,
-                "elo": 2308,
+                "elo": 2303,
                 "top": 2423,
                 "points": 84,
                 "pb": 407068,
@@ -87563,6 +87549,20 @@
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1796643856000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2303,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1795995806000,
                     "type": "BURIED_TREASURE",
