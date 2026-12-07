@@ -1,5 +1,5 @@
 {
-    "date": 1796606401000,
+    "date": 1796607001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -83946,20 +83946,6 @@
                     "time": 519844,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792286405000,
-                    "type": "VILLAGE",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "0562802e736e47c581b2ef095e2ed067",
-                    "elo": 2127,
-                    "change": -18,
-                    "oelo": 2214,
-                    "ochange": 18,
-                    "time": 326744,
-                    "forfeited": true,
-                    "decayed": false
                 }
             ]
         },
@@ -115356,20 +115342,6 @@
                     "time": 663572,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792286405000,
-                    "type": "VILLAGE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "253b53d832ab4bafb5ee0308d5164ccf",
-                    "elo": 2214,
-                    "change": 18,
-                    "oelo": 2127,
-                    "ochange": -18,
-                    "time": 326744,
-                    "forfeited": true,
-                    "decayed": false
                 }
             ]
         },
@@ -141204,20 +141176,6 @@
                     "time": 663572,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792286835000,
-                    "type": "VILLAGE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "939ddf85303441de901d60bfa4109318",
-                    "elo": 2101,
-                    "change": 19,
-                    "oelo": 2022,
-                    "ochange": -19,
-                    "time": 626931,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -143179,22 +143137,36 @@
             "uuid": "4f3e7905554345698e41f88caa4c088e",
             "stats": {
                 "rank": 39,
-                "elo": 2246,
-                "top": 2250,
+                "elo": 2258,
+                "top": 2258,
                 "points": 10,
                 "pb": 399681,
-                "current": 1,
+                "current": 2,
                 "streak": 10,
-                "matches": 1767,
-                "playtime": 972585846,
-                "finished": 741,
-                "finishtime": 437986617,
-                "won": 857,
+                "matches": 1768,
+                "playtime": 973355762,
+                "finished": 742,
+                "finishtime": 438756533,
+                "won": 858,
                 "lost": 821,
                 "forfeited": 208
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1796606713000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "8c42b71966f745029ddb4bda790bf97c",
+                    "elo": 2258,
+                    "change": 12,
+                    "oelo": 2003,
+                    "ochange": -12,
+                    "time": 769916,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796605813000,
                     "type": "VILLAGE",
