@@ -1,5 +1,5 @@
 {
-    "date": 1796639401000,
+    "date": 1796640001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -54039,7 +54039,7 @@
             "uuid": "7665f76f431b41c6b321bea16aff913b",
             "stats": {
                 "rank": 16,
-                "elo": 2371,
+                "elo": 2366,
                 "top": 2518,
                 "points": 115,
                 "pb": 379295,
@@ -54055,6 +54055,20 @@
             },
             "country": null,
             "matches": [
+                {
+                    "date": 1796639956000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2366,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1795991948000,
                     "type": "RUINED_PORTAL",
