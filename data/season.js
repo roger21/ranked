@@ -1,5 +1,5 @@
 {
-    "date": 1796646601000,
+    "date": 1796647202000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -173382,20 +173382,6 @@
                     "time": 684697,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792327074000,
-                    "type": null,
-                    "bastion": null,
-                    "result": "draw",
-                    "opponent": null,
-                    "elo": 2078,
-                    "change": -5,
-                    "oelo": 0,
-                    "ochange": 0,
-                    "time": 0,
-                    "forfeited": true,
-                    "decayed": true
                 }
             ]
         },
