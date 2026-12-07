@@ -1,5 +1,5 @@
 {
-    "date": 1796629801000,
+    "date": 1796630401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -124688,20 +124688,6 @@
                     "oelo": 1749,
                     "ochange": 24,
                     "time": 673082,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792310269000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "5b0a001b1fb4484f97c895a77ce21ffa",
-                    "elo": 1848,
-                    "change": -22,
-                    "oelo": 1847,
-                    "ochange": 22,
-                    "time": 573520,
                     "forfeited": false,
                     "decayed": false
                 }
