@@ -1,5 +1,5 @@
 {
-    "date": 1796725801000,
+    "date": 1796726401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -6452,20 +6452,6 @@
                     "oelo": 2209,
                     "ochange": 22,
                     "time": 481788,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792405884000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "734a1c6118754829acc234135470152c",
-                    "elo": 2248,
-                    "change": 12,
-                    "oelo": 1999,
-                    "ochange": -12,
-                    "time": 652376,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -54467,7 +54453,7 @@
             "uuid": "7665f76f431b41c6b321bea16aff913b",
             "stats": {
                 "rank": 17,
-                "elo": 2366,
+                "elo": 2361,
                 "top": 2518,
                 "points": 115,
                 "pb": 379295,
@@ -54483,6 +54469,20 @@
             },
             "country": null,
             "matches": [
+                {
+                    "date": 1796726358000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2361,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796639956000,
                     "type": null,
@@ -55888,7 +55888,7 @@
         {
             "uuid": "bbd1dbd2f3ed4c43b62fc7572229ee61",
             "stats": {
-                "rank": 18,
+                "rank": 17,
                 "elo": 2361,
                 "top": 2522,
                 "points": 58,
@@ -198508,20 +198508,6 @@
                     "oelo": 2017,
                     "ochange": 20,
                     "time": 630778,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792405884000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "ac601ce7376f49cea7ce14cd577dac85",
-                    "elo": 1999,
-                    "change": -12,
-                    "oelo": 2248,
-                    "ochange": 12,
-                    "time": 652376,
                     "forfeited": false,
                     "decayed": false
                 }
