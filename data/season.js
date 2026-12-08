@@ -1,5 +1,5 @@
 {
-    "date": 1796692801000,
+    "date": 1796693401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -118800,20 +118800,6 @@
                     "oelo": 2002,
                     "ochange": 20,
                     "time": 644371,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792373000000,
-                    "type": "SHIPWRECK",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "1ad3ce1d756144e2b967299789c28030",
-                    "elo": 1987,
-                    "change": -28,
-                    "oelo": 1803,
-                    "ochange": 28,
-                    "time": 535945,
                     "forfeited": false,
                     "decayed": false
                 }
