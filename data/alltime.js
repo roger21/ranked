@@ -6447,13 +6447,13 @@
         },
         "pb": 409746,
         "streak": 14,
-        "matches": 11392,
-        "playtime": 6893144875,
+        "matches": 11393,
+        "playtime": 6893614190,
         "finished": 5027,
         "finishtime": 3315555516,
         "won": 6059,
-        "lost": 5167,
-        "forfeited": 1215
+        "lost": 5168,
+        "forfeited": 1216
     },
     "e4cd494a4e0a423b9988618b86858c96": {
         "country": "ug",
