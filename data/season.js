@@ -1,5 +1,5 @@
 {
-    "date": 1796724001000,
+    "date": 1796724601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -6480,20 +6480,6 @@
                     "oelo": 1969,
                     "ochange": -12,
                     "time": 510074,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792404355000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "681679a877ef413c97da63162e835935",
-                    "elo": 2224,
-                    "change": 13,
-                    "oelo": 1983,
-                    "ochange": -13,
-                    "time": 536310,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -93980,8 +93966,8 @@
         {
             "uuid": "aa5a894a4d5340f49683fdfd1ea9c523",
             "stats": {
-                "rank": 30,
-                "elo": 2312,
+                "rank": 31,
+                "elo": 2307,
                 "top": 2343,
                 "points": 90,
                 "pb": 417219,
@@ -93997,6 +93983,20 @@
             },
             "country": "no",
             "matches": [
+                {
+                    "date": 1796724618000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2307,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796638216000,
                     "type": null,
@@ -95052,7 +95052,7 @@
         {
             "uuid": "78ea25c3db9a4830ba7e78074bd6fd10",
             "stats": {
-                "rank": 31,
+                "rank": 30,
                 "elo": 2311,
                 "top": 2492,
                 "points": 25,
@@ -198550,20 +198550,6 @@
                     "oelo": 1822,
                     "ochange": -14,
                     "time": 461447,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792404284000,
-                    "type": "SHIPWRECK",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "d10be6f072a34e069882ae04bfe60c98",
-                    "elo": 1997,
-                    "change": -22,
-                    "oelo": 1981,
-                    "ochange": 22,
-                    "time": 566957,
                     "forfeited": false,
                     "decayed": false
                 }
