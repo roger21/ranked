@@ -1,5 +1,5 @@
 {
-    "date": 1796788201000,
+    "date": 1796788801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -150936,23 +150936,37 @@
         {
             "uuid": "0562802e736e47c581b2ef095e2ed067",
             "stats": {
-                "rank": 41,
-                "elo": 2247,
+                "rank": 48,
+                "elo": 2220,
                 "top": 2418,
                 "points": 39,
                 "pb": 385540,
-                "current": 3,
+                "current": 0,
                 "streak": 10,
-                "matches": 1906,
-                "playtime": 1009039404,
+                "matches": 1907,
+                "playtime": 1009770274,
                 "finished": 870,
                 "finishtime": 509720013,
                 "won": 1002,
-                "lost": 886,
+                "lost": 887,
                 "forfeited": 335
             },
             "country": "br",
             "matches": [
+                {
+                    "date": 1796788833000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "TREASURE",
+                    "result": "lost",
+                    "opponent": "ea2b3799645743df906350b7110d21e7",
+                    "elo": 2220,
+                    "change": -27,
+                    "oelo": 2067,
+                    "ochange": 27,
+                    "time": 730870,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1796787271000,
                     "type": "RUINED_PORTAL",
@@ -163446,7 +163460,7 @@
         {
             "uuid": "070d5851c46a4a2da91e6ddfdb741d7f",
             "stats": {
-                "rank": 42,
+                "rank": 41,
                 "elo": 2244,
                 "top": 2381,
                 "points": 38,
@@ -170846,7 +170860,7 @@
         {
             "uuid": "eb136e7e26124f8daa99e521da609135",
             "stats": {
-                "rank": 43,
+                "rank": 42,
                 "elo": 2240,
                 "top": 2360,
                 "points": 65,
@@ -178190,7 +178204,7 @@
         {
             "uuid": "cbc4685f701c49319fb424430604b553",
             "stats": {
-                "rank": 44,
+                "rank": 43,
                 "elo": 2233,
                 "top": 2375,
                 "points": 48,
@@ -179388,7 +179402,7 @@
         {
             "uuid": "da5e15a7d3c04a84b432defd5a15c910",
             "stats": {
-                "rank": 45,
+                "rank": 44,
                 "elo": 2230,
                 "top": 2275,
                 "points": 12,
@@ -180572,7 +180586,7 @@
         {
             "uuid": "9589914cf31a420bbcb07cd0768eec28",
             "stats": {
-                "rank": 46,
+                "rank": 45,
                 "elo": 2225,
                 "top": 2248,
                 "points": 19,
@@ -185900,7 +185914,7 @@
         {
             "uuid": "c41b14ac0f1547aeb7690276d82aa458",
             "stats": {
-                "rank": 46,
+                "rank": 45,
                 "elo": 2225,
                 "top": 2225,
                 "points": 13,
@@ -191144,7 +191158,7 @@
         {
             "uuid": "734a1c6118754829acc234135470152c",
             "stats": {
-                "rank": 48,
+                "rank": 47,
                 "elo": 2223,
                 "top": 2359,
                 "points": 28,
