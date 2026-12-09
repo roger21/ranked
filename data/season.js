@@ -1,5 +1,5 @@
 {
-    "date": 1796810402000,
+    "date": 1796811001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -10576,20 +10576,6 @@
                     "oelo": 2018,
                     "ochange": -11,
                     "time": 526024,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792490825000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "f0103fdd182548828ba66883fdd05214",
-                    "elo": 2280,
-                    "change": 13,
-                    "oelo": 2057,
-                    "ochange": -13,
-                    "time": 491808,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -103892,8 +103878,8 @@
         {
             "uuid": "aa5a894a4d5340f49683fdfd1ea9c523",
             "stats": {
-                "rank": 30,
-                "elo": 2307,
+                "rank": 31,
+                "elo": 2302,
                 "top": 2343,
                 "points": 90,
                 "pb": 417219,
@@ -103909,6 +103895,20 @@
             },
             "country": "no",
             "matches": [
+                {
+                    "date": 1796811019000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2302,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796724618000,
                     "type": null,
@@ -104978,7 +104978,7 @@
         {
             "uuid": "8c7208adf2784bacb3715ab657cd80bd",
             "stats": {
-                "rank": 31,
+                "rank": 30,
                 "elo": 2304,
                 "top": 2304,
                 "points": 15,
