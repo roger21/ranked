@@ -1,5 +1,5 @@
 {
-    "date": 1796876401000,
+    "date": 1796877001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -78169,7 +78169,7 @@
             "uuid": "7c92678742eb4e819f3122017697ae3d",
             "stats": {
                 "rank": 24,
-                "elo": 2325,
+                "elo": 2320,
                 "top": 2440,
                 "points": 115,
                 "pb": 372595,
@@ -78185,6 +78185,20 @@
             },
             "country": "hk",
             "matches": [
+                {
+                    "date": 1796876841000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2320,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796228829000,
                     "type": "SHIPWRECK",
@@ -179606,20 +179620,6 @@
                     "oelo": 1700,
                     "ochange": -12,
                     "time": 586565,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792556419000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "0388b80ebe6c4216b4a8305c0cd27894",
-                    "elo": 1953,
-                    "change": 22,
-                    "oelo": 1964,
-                    "ochange": -22,
-                    "time": 724329,
                     "forfeited": false,
                     "decayed": false
                 }
