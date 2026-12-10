@@ -1,5 +1,5 @@
 {
-    "date": 1796898601000,
+    "date": 1796899202000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -66852,8 +66852,8 @@
         {
             "uuid": "7665f76f431b41c6b321bea16aff913b",
             "stats": {
-                "rank": 19,
-                "elo": 2356,
+                "rank": 20,
+                "elo": 2351,
                 "top": 2518,
                 "points": 115,
                 "pb": 379295,
@@ -66869,6 +66869,20 @@
             },
             "country": null,
             "matches": [
+                {
+                    "date": 1796899161000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2351,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796812759000,
                     "type": null,
@@ -184822,20 +184836,6 @@
                     "oelo": 1857,
                     "ochange": -13,
                     "time": 575708,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792578687000,
-                    "type": "VILLAGE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "d30aa493035d4b168c8a4a1c20c766c8",
-                    "elo": 2065,
-                    "change": 17,
-                    "oelo": 1946,
-                    "ochange": -17,
-                    "time": 603839,
                     "forfeited": false,
                     "decayed": false
                 }
