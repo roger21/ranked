@@ -1,5 +1,5 @@
 {
-    "date": 1796908201000,
+    "date": 1796908801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -93771,7 +93771,7 @@
             "uuid": "253b53d832ab4bafb5ee0308d5164ccf",
             "stats": {
                 "rank": 30,
-                "elo": 2308,
+                "elo": 2303,
                 "top": 2489,
                 "points": 138,
                 "pb": 365637,
@@ -93787,6 +93787,20 @@
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1796908702000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2303,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796822299000,
                     "type": null,
@@ -116796,20 +116810,6 @@
                     "oelo": 1975,
                     "ochange": -15,
                     "time": 641264,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792588579000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "3fa40d15dadb46368aa72bc4827dae73",
-                    "elo": 2141,
-                    "change": 16,
-                    "oelo": 1992,
-                    "ochange": -16,
-                    "time": 458777,
                     "forfeited": false,
                     "decayed": false
                 }
