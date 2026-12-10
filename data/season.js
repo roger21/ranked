@@ -1,5 +1,5 @@
 {
-    "date": 1796903401000,
+    "date": 1796904001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -89836,20 +89836,6 @@
                     "time": 593542,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792583464000,
-                    "type": "VILLAGE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "3fa40d15dadb46368aa72bc4827dae73",
-                    "elo": 2274,
-                    "change": 13,
-                    "oelo": 2046,
-                    "ochange": -13,
-                    "time": 600368,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -93888,20 +93874,6 @@
                     "oelo": 1802,
                     "ochange": 24,
                     "time": 627054,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792583710000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "d30aa493035d4b168c8a4a1c20c766c8",
-                    "elo": 1887,
-                    "change": -19,
-                    "oelo": 1942,
-                    "ochange": 19,
-                    "time": 775226,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -184682,20 +184654,6 @@
                     "oelo": 2287,
                     "ochange": 13,
                     "time": 593542,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792583957000,
-                    "type": "SHIPWRECK",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "ed0605bc88fa411f8f1d530323efd867",
-                    "elo": 2077,
-                    "change": 17,
-                    "oelo": 1950,
-                    "ochange": -17,
-                    "time": 643471,
                     "forfeited": false,
                     "decayed": false
                 }
