@@ -6327,13 +6327,13 @@
         },
         "pb": 412321,
         "streak": 11,
-        "matches": 2326,
-        "playtime": 1382613554,
+        "matches": 2327,
+        "playtime": 1382913007,
         "finished": 1018,
         "finishtime": 646677312,
         "won": 1241,
-        "lost": 998,
-        "forfeited": 210
+        "lost": 999,
+        "forfeited": 211
     },
     "dd34e44dfe5d4e05923d876b9c34ca5f": {
         "country": "us",
