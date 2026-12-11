@@ -1,5 +1,5 @@
 {
-    "date": 1796962801000,
+    "date": 1796963401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -82037,7 +82037,7 @@
             "uuid": "7c92678742eb4e819f3122017697ae3d",
             "stats": {
                 "rank": 28,
-                "elo": 2320,
+                "elo": 2315,
                 "top": 2440,
                 "points": 115,
                 "pb": 372595,
@@ -82053,6 +82053,20 @@
             },
             "country": "hk",
             "matches": [
+                {
+                    "date": 1796963243000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2315,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796876841000,
                     "type": null,
@@ -122271,20 +122285,6 @@
                     "ochange": 28,
                     "time": 758135,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792643352000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "0388b80ebe6c4216b4a8305c0cd27894",
-                    "elo": 2166,
-                    "change": -28,
-                    "oelo": 1987,
-                    "ochange": 28,
-                    "time": 276448,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
