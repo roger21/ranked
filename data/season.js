@@ -1,5 +1,5 @@
 {
-    "date": 1796968801000,
+    "date": 1796969401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -12826,20 +12826,6 @@
                     "time": 503543,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792648895000,
-                    "type": "VILLAGE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "00f996cd910f479ba0903d85c2bdb1e0",
-                    "elo": 2420,
-                    "change": 8,
-                    "oelo": 2034,
-                    "ochange": -8,
-                    "time": 553159,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -19183,20 +19169,6 @@
                     "ochange": -21,
                     "time": 583663,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792649254000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "681679a877ef413c97da63162e835935",
-                    "elo": 2291,
-                    "change": 11,
-                    "oelo": 2006,
-                    "ochange": -11,
-                    "time": 344604,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
