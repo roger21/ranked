@@ -1,5 +1,5 @@
 {
-    "date": 1797040801000,
+    "date": 1797041401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -108470,20 +108470,6 @@
                     "time": 322836,
                     "forfeited": true,
                     "decayed": false
-                },
-                {
-                    "date": 1792720900000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "f2e05ad464b54d288fa18da14e9a2786",
-                    "elo": 1958,
-                    "change": 13,
-                    "oelo": 1732,
-                    "ochange": -13,
-                    "time": 621429,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -192153,14 +192139,14 @@
             "uuid": "ea2b3799645743df906350b7110d21e7",
             "stats": {
                 "rank": 48,
-                "elo": 2221,
+                "elo": 2219,
                 "top": 2355,
                 "points": 35,
                 "pb": 364881,
                 "current": 1,
                 "streak": 8,
-                "matches": 498,
-                "playtime": 275995944,
+                "matches": 499,
+                "playtime": 276666658,
                 "finished": 236,
                 "finishtime": 134585505,
                 "won": 265,
@@ -192169,6 +192155,20 @@
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1797040934000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "STABLES",
+                    "result": "draw",
+                    "opponent": "4bf064c642dc4937a5b0d9b6327a7119",
+                    "elo": 2219,
+                    "change": -2,
+                    "oelo": 2086,
+                    "ochange": 2,
+                    "time": 670714,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1797040188000,
                     "type": "SHIPWRECK",
