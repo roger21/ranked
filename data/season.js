@@ -1,5 +1,5 @@
 {
-    "date": 1797052201000,
+    "date": 1797052801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -6636,20 +6636,6 @@
                     "time": 755264,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792732568000,
-                    "type": "VILLAGE",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "a54e3bc4c6354b07a236b81efbcfe791",
-                    "elo": 2337,
-                    "change": -20,
-                    "oelo": 2364,
-                    "ochange": 20,
-                    "time": 526823,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -9428,20 +9414,6 @@
                     "oelo": 2067,
                     "ochange": 28,
                     "time": 648741,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792732757000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "b140bbd0317d4eba89d34288f1b8f0c7",
-                    "elo": 2265,
-                    "change": 16,
-                    "oelo": 2123,
-                    "ochange": -16,
-                    "time": 670858,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -21556,20 +21528,6 @@
                     "oelo": 1945,
                     "ochange": -7,
                     "time": 535888,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792732568000,
-                    "type": "VILLAGE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "4cf401d7b9474756b06a653867d22fca",
-                    "elo": 2364,
-                    "change": 20,
-                    "oelo": 2337,
-                    "ochange": -20,
-                    "time": 526823,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -106278,20 +106236,6 @@
                     "time": 531871,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792732503000,
-                    "type": null,
-                    "bastion": null,
-                    "result": "draw",
-                    "opponent": null,
-                    "elo": 1835,
-                    "change": -5,
-                    "oelo": 0,
-                    "ochange": 0,
-                    "time": 0,
-                    "forfeited": true,
-                    "decayed": true
                 }
             ]
         },
@@ -143744,20 +143688,6 @@
                     "oelo": 2256,
                     "ochange": 16,
                     "time": 524796,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792732757000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "70eb9286e3e24153a8b37c8f884f1292",
-                    "elo": 2123,
-                    "change": -16,
-                    "oelo": 2265,
-                    "ochange": 16,
-                    "time": 670858,
                     "forfeited": false,
                     "decayed": false
                 }
