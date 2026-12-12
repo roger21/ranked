@@ -1,5 +1,5 @@
 {
-    "date": 1797076201000,
+    "date": 1797076801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -172290,23 +172290,37 @@
         {
             "uuid": "734a1c6118754829acc234135470152c",
             "stats": {
-                "rank": 45,
-                "elo": 2236,
+                "rank": 49,
+                "elo": 2220,
                 "top": 2359,
                 "points": 28,
                 "pb": 352809,
-                "current": 4,
+                "current": 0,
                 "streak": 12,
-                "matches": 1195,
-                "playtime": 680436673,
+                "matches": 1196,
+                "playtime": 680974649,
                 "finished": 559,
                 "finishtime": 330152368,
                 "won": 636,
-                "lost": 542,
+                "lost": 543,
                 "forfeited": 41
             },
             "country": "kr",
             "matches": [
+                {
+                    "date": 1797076887000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "TREASURE",
+                    "result": "lost",
+                    "opponent": "64858295eb754646b03caead840391a2",
+                    "elo": 2220,
+                    "change": -16,
+                    "oelo": 2376,
+                    "ochange": 16,
+                    "time": 537976,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797076287000,
                     "type": "SHIPWRECK",
@@ -178038,7 +178052,7 @@
         {
             "uuid": "c41b14ac0f1547aeb7690276d82aa458",
             "stats": {
-                "rank": 46,
+                "rank": 45,
                 "elo": 2228,
                 "top": 2228,
                 "points": 13,
@@ -182848,7 +182862,7 @@
         {
             "uuid": "eb136e7e26124f8daa99e521da609135",
             "stats": {
-                "rank": 46,
+                "rank": 45,
                 "elo": 2228,
                 "top": 2360,
                 "points": 65,
@@ -190906,7 +190920,7 @@
         {
             "uuid": "ea2b3799645743df906350b7110d21e7",
             "stats": {
-                "rank": 48,
+                "rank": 47,
                 "elo": 2227,
                 "top": 2355,
                 "points": 35,
@@ -195912,7 +195926,7 @@
         {
             "uuid": "9589914cf31a420bbcb07cd0768eec28",
             "stats": {
-                "rank": 49,
+                "rank": 48,
                 "elo": 2225,
                 "top": 2248,
                 "points": 19,
