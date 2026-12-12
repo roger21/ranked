@@ -1,5 +1,5 @@
 {
-    "date": 1797064202000,
+    "date": 1797064801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -12138,20 +12138,6 @@
                     "oelo": 1889,
                     "ochange": -11,
                     "time": 725879,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792744797000,
-                    "type": "SHIPWRECK",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "b140bbd0317d4eba89d34288f1b8f0c7",
-                    "elo": 2169,
-                    "change": -21,
-                    "oelo": 2178,
-                    "ochange": 21,
-                    "time": 809032,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -37381,20 +37367,6 @@
                     "ochange": 26,
                     "time": 244161,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1792744573000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "040e328fcb6e47b594c57ee9fc24333e",
-                    "elo": 2214,
-                    "change": -29,
-                    "oelo": 2014,
-                    "ochange": 29,
-                    "time": 530843,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -143016,20 +142988,6 @@
                     "oelo": 2208,
                     "ochange": 20,
                     "time": 476861,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792744797000,
-                    "type": "SHIPWRECK",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "70eb9286e3e24153a8b37c8f884f1292",
-                    "elo": 2178,
-                    "change": 21,
-                    "oelo": 2169,
-                    "ochange": -21,
-                    "time": 809032,
                     "forfeited": false,
                     "decayed": false
                 }
