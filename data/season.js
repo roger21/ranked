@@ -1,5 +1,5 @@
 {
-    "date": 1797155401000,
+    "date": 1797156001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -58345,20 +58345,6 @@
                     "ochange": 2,
                     "time": 479768,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1792835646000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "f2e05ad464b54d288fa18da14e9a2786",
-                    "elo": 2115,
-                    "change": 12,
-                    "oelo": 1857,
-                    "ochange": -12,
-                    "time": 592447,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -167906,20 +167892,6 @@
                     "oelo": 1738,
                     "ochange": -15,
                     "time": 484560,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792835859000,
-                    "type": "SHIPWRECK",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "afee11f6ce2f4c6ab25a3b011127e71d",
-                    "elo": 1899,
-                    "change": -18,
-                    "oelo": 1986,
-                    "ochange": 18,
-                    "time": 672640,
                     "forfeited": false,
                     "decayed": false
                 }
