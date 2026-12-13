@@ -1,5 +1,5 @@
 {
-    "date": 1797148201000,
+    "date": 1797148801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -114364,20 +114364,6 @@
                     "oelo": 1969,
                     "ochange": 22,
                     "time": 689239,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792828650000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "48d9df3377554043ba39a8500c7ad702",
-                    "elo": 1997,
-                    "change": 17,
-                    "oelo": 1889,
-                    "ochange": -17,
-                    "time": 513885,
                     "forfeited": false,
                     "decayed": false
                 }
