@@ -1,5 +1,5 @@
 {
-    "date": 1797133801000,
+    "date": 1797134401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -9661,22 +9661,36 @@
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
             "stats": {
                 "rank": 4,
-                "elo": 2573,
+                "elo": 2552,
                 "top": 2637,
                 "points": 197,
                 "pb": 375933,
                 "current": 0,
                 "streak": 19,
-                "matches": 636,
-                "playtime": 348689319,
+                "matches": 637,
+                "playtime": 349176905,
                 "finished": 389,
                 "finishtime": 218047659,
                 "won": 429,
-                "lost": 199,
+                "lost": 200,
                 "forfeited": 1
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1797134407000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "TREASURE",
+                    "result": "lost",
+                    "opponent": "2ef2bfed3d084649b56290328970ace9",
+                    "elo": 2552,
+                    "change": -21,
+                    "oelo": 2567,
+                    "ochange": 21,
+                    "time": 487586,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797132385000,
                     "type": "BURIED_TREASURE",
@@ -15192,23 +15206,37 @@
         {
             "uuid": "2ef2bfed3d084649b56290328970ace9",
             "stats": {
-                "rank": 6,
-                "elo": 2546,
-                "top": 2546,
+                "rank": 4,
+                "elo": 2567,
+                "top": 2567,
                 "points": 113,
                 "pb": 369708,
-                "current": 14,
-                "streak": 14,
-                "matches": 707,
-                "playtime": 387299546,
-                "finished": 369,
-                "finishtime": 204720190,
-                "won": 414,
+                "current": 15,
+                "streak": 15,
+                "matches": 708,
+                "playtime": 387787132,
+                "finished": 370,
+                "finishtime": 205207776,
+                "won": 415,
                 "lost": 275,
                 "forfeited": 0
             },
             "country": "us",
             "matches": [
+                {
+                    "date": 1797134407000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "ac601ce7376f49cea7ce14cd577dac85",
+                    "elo": 2567,
+                    "change": 21,
+                    "oelo": 2552,
+                    "ochange": -21,
+                    "time": 487586,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797053172000,
                     "type": "DESERT_TEMPLE",
@@ -123665,7 +123693,7 @@
             "uuid": "5ee577fdc1af45d3a6fb3e086cc293fb",
             "stats": {
                 "rank": 34,
-                "elo": 2294,
+                "elo": 2289,
                 "top": 2357,
                 "points": 31,
                 "pb": 430363,
@@ -123681,6 +123709,20 @@
             },
             "country": "il",
             "matches": [
+                {
+                    "date": 1797134362000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2289,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796486356000,
                     "type": "DESERT_TEMPLE",
