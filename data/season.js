@@ -1,5 +1,5 @@
 {
-    "date": 1797148801000,
+    "date": 1797149401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -6601,22 +6601,36 @@
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
             "stats": {
                 "rank": 3,
-                "elo": 2636,
-                "top": 2637,
+                "elo": 2642,
+                "top": 2642,
                 "points": 197,
                 "pb": 375933,
-                "current": 11,
+                "current": 12,
                 "streak": 19,
-                "matches": 648,
-                "playtime": 355024577,
-                "finished": 398,
-                "finishtime": 223329277,
-                "won": 440,
+                "matches": 649,
+                "playtime": 355597452,
+                "finished": 399,
+                "finishtime": 223902152,
+                "won": 441,
                 "lost": 200,
                 "forfeited": 1
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1797148836000,
+                    "type": "VILLAGE",
+                    "bastion": "BRIDGE",
+                    "result": "won",
+                    "opponent": "8393e90d9dd94a3eb838146a5ae5b724",
+                    "elo": 2642,
+                    "change": 6,
+                    "oelo": 2151,
+                    "ochange": -6,
+                    "time": 572875,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797146621000,
                     "type": "RUINED_PORTAL",
