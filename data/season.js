@@ -1,5 +1,5 @@
 {
-    "date": 1797130201000,
+    "date": 1797130801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -9675,22 +9675,36 @@
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
             "stats": {
                 "rank": 4,
-                "elo": 2586,
+                "elo": 2600,
                 "top": 2637,
                 "points": 197,
                 "pb": 375933,
-                "current": 8,
+                "current": 9,
                 "streak": 19,
-                "matches": 633,
-                "playtime": 347071747,
-                "finished": 387,
-                "finishtime": 216997382,
-                "won": 427,
+                "matches": 634,
+                "playtime": 347577706,
+                "finished": 388,
+                "finishtime": 217503341,
+                "won": 428,
                 "lost": 198,
                 "forfeited": 1
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1797130762000,
+                    "type": "SHIPWRECK",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "253b53d832ab4bafb5ee0308d5164ccf",
+                    "elo": 2600,
+                    "change": 14,
+                    "oelo": 2407,
+                    "ochange": -14,
+                    "time": 505959,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797130203000,
                     "type": "VILLAGE",
@@ -25655,22 +25669,36 @@
             "uuid": "253b53d832ab4bafb5ee0308d5164ccf",
             "stats": {
                 "rank": 10,
-                "elo": 2421,
+                "elo": 2407,
                 "top": 2489,
                 "points": 138,
                 "pb": 365637,
-                "current": 1,
+                "current": 0,
                 "streak": 12,
-                "matches": 754,
-                "playtime": 403168080,
+                "matches": 755,
+                "playtime": 403674039,
                 "finished": 387,
                 "finishtime": 216694538,
                 "won": 439,
-                "lost": 299,
+                "lost": 300,
                 "forfeited": 31
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1797130762000,
+                    "type": "SHIPWRECK",
+                    "bastion": "STABLES",
+                    "result": "lost",
+                    "opponent": "ac601ce7376f49cea7ce14cd577dac85",
+                    "elo": 2407,
+                    "change": -14,
+                    "oelo": 2600,
+                    "ochange": 14,
+                    "time": 505959,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797130160000,
                     "type": "BURIED_TREASURE",
