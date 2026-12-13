@@ -1,5 +1,5 @@
 {
-    "date": 1797157801000,
+    "date": 1797158401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -87892,8 +87892,8 @@
         {
             "uuid": "7665f76f431b41c6b321bea16aff913b",
             "stats": {
-                "rank": 25,
-                "elo": 2341,
+                "rank": 26,
+                "elo": 2336,
                 "top": 2518,
                 "points": 115,
                 "pb": 379295,
@@ -87909,6 +87909,20 @@
             },
             "country": null,
             "matches": [
+                {
+                    "date": 1797158423000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2336,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1797072019000,
                     "type": null,
@@ -88740,7 +88754,7 @@
         {
             "uuid": "b516d1d18261467bbb6f447f0c111be7",
             "stats": {
-                "rank": 26,
+                "rank": 25,
                 "elo": 2340,
                 "top": 2340,
                 "points": 23,
@@ -167795,20 +167809,6 @@
                     "ochange": -23,
                     "time": 496361,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1792838137000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "942c55bca9b7400e8e0b5b442b669ee8",
-                    "elo": 1910,
-                    "change": 17,
-                    "oelo": 1797,
-                    "ochange": -17,
-                    "time": 608132,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
