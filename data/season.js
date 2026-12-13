@@ -1,5 +1,5 @@
 {
-    "date": 1797153001000,
+    "date": 1797153601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -58387,20 +58387,6 @@
                     "ochange": -14,
                     "time": 306921,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1792833002000,
-                    "type": "SHIPWRECK",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "4cef9655ddc34bd19a5bc380f6adad24",
-                    "elo": 2114,
-                    "change": -26,
-                    "oelo": 2007,
-                    "ochange": 26,
-                    "time": 599376,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
