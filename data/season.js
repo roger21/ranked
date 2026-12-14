@@ -1,5 +1,5 @@
 {
-    "date": 1797247801000,
+    "date": 1797248401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -53678,20 +53678,6 @@
                     "time": 530719,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792928047000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "f9c5246bc17440cc94c03b54308c3d13",
-                    "elo": 2055,
-                    "change": -27,
-                    "oelo": 1906,
-                    "ochange": 27,
-                    "time": 707333,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -104729,20 +104715,6 @@
                     "ochange": -14,
                     "time": 241419,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1792928176000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "dacf61a7b4f74f9cb83512d7f2fe88a9",
-                    "elo": 2064,
-                    "change": -27,
-                    "oelo": 1904,
-                    "ochange": 27,
-                    "time": 532277,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
