@@ -1,5 +1,5 @@
 {
-    "date": 1797237601000,
+    "date": 1797238201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -6825,22 +6825,36 @@
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
             "stats": {
                 "rank": 3,
-                "elo": 2636,
+                "elo": 2642,
                 "top": 2684,
                 "points": 197,
                 "pb": 375933,
-                "current": 3,
+                "current": 4,
                 "streak": 19,
-                "matches": 668,
-                "playtime": 366186406,
-                "finished": 412,
-                "finishtime": 231659396,
-                "won": 456,
+                "matches": 669,
+                "playtime": 366728677,
+                "finished": 413,
+                "finishtime": 232201667,
+                "won": 457,
                 "lost": 204,
                 "forfeited": 1
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1797238071000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "BRIDGE",
+                    "result": "won",
+                    "opponent": "f0103fdd182548828ba66883fdd05214",
+                    "elo": 2642,
+                    "change": 6,
+                    "oelo": 2119,
+                    "ochange": -6,
+                    "time": 542271,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797237102000,
                     "type": "SHIPWRECK",
