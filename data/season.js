@@ -1,5 +1,5 @@
 {
-    "date": 1797214201000,
+    "date": 1797214801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -82788,20 +82788,6 @@
                     "time": 667244,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792894707000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "0562802e736e47c581b2ef095e2ed067",
-                    "elo": 2151,
-                    "change": -18,
-                    "oelo": 2250,
-                    "ochange": 18,
-                    "time": 503825,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -163223,20 +163209,6 @@
                     "ochange": 21,
                     "time": 344305,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1792894417000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "373fddb563124e13b043ea9c571595cd",
-                    "elo": 1821,
-                    "change": -15,
-                    "oelo": 1989,
-                    "ochange": 15,
-                    "time": 556779,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
