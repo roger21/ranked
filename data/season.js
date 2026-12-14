@@ -1,5 +1,5 @@
 {
-    "date": 1797225001000,
+    "date": 1797225601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -6825,22 +6825,36 @@
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
             "stats": {
                 "rank": 3,
-                "elo": 2638,
+                "elo": 2645,
                 "top": 2684,
                 "points": 197,
                 "pb": 375933,
-                "current": 1,
+                "current": 2,
                 "streak": 19,
-                "matches": 658,
-                "playtime": 360267816,
-                "finished": 404,
-                "finishtime": 226737024,
-                "won": 448,
+                "matches": 659,
+                "playtime": 360795368,
+                "finished": 405,
+                "finishtime": 227264576,
+                "won": 449,
                 "lost": 202,
                 "forfeited": 1
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1797225093000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "f0103fdd182548828ba66883fdd05214",
+                    "elo": 2645,
+                    "change": 7,
+                    "oelo": 2196,
+                    "ochange": -7,
+                    "time": 527552,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797224096000,
                     "type": "VILLAGE",
@@ -81070,20 +81084,6 @@
                     "oelo": 1975,
                     "ochange": -13,
                     "time": 540427,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792905224000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "350579d3e06341a0997ac47a91f2ac98",
-                    "elo": 2180,
-                    "change": 11,
-                    "oelo": 1883,
-                    "ochange": -11,
-                    "time": 647900,
                     "forfeited": false,
                     "decayed": false
                 }
