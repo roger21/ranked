@@ -1037,11 +1037,11 @@
         },
         "pb": 426014,
         "streak": 15,
-        "matches": 2457,
-        "playtime": 1619652127,
-        "finished": 1002,
-        "finishtime": 696972547,
-        "won": 1307,
+        "matches": 2458,
+        "playtime": 1620287137,
+        "finished": 1003,
+        "finishtime": 697607557,
+        "won": 1308,
         "lost": 1044,
         "forfeited": 37
     },
@@ -2575,12 +2575,12 @@
         },
         "pb": 399150,
         "streak": 14,
-        "matches": 1887,
-        "playtime": 1122094990,
+        "matches": 1888,
+        "playtime": 1122678680,
         "finished": 831,
         "finishtime": 540672349,
         "won": 1066,
-        "lost": 748,
+        "lost": 749,
         "forfeited": 208
     },
     "5ee577fdc1af45d3a6fb3e086cc293fb": {
@@ -3148,7 +3148,7 @@
             "9": 1975,
             "10": 2064,
             "11": 1956,
-            "12": 1717
+            "12": 1739
         },
         "points": {
             "1": 0,
@@ -3165,11 +3165,11 @@
         },
         "pb": 453304,
         "streak": 13,
-        "matches": 846,
-        "playtime": 512264692,
-        "finished": 416,
-        "finishtime": 271042053,
-        "won": 515,
+        "matches": 847,
+        "playtime": 512757549,
+        "finished": 417,
+        "finishtime": 271534910,
+        "won": 516,
         "lost": 274,
         "forfeited": 41
     },
@@ -4827,7 +4827,7 @@
             "9": 2714,
             "10": 2808,
             "11": 2637,
-            "12": 2685
+            "12": 2690
         },
         "points": {
             "3": 0,
@@ -4843,11 +4843,11 @@
         },
         "pb": 342766,
         "streak": 26,
-        "matches": 5321,
-        "playtime": 2971579897,
-        "finished": 3158,
-        "finishtime": 1804554517,
-        "won": 3631,
+        "matches": 5322,
+        "playtime": 2972163587,
+        "finished": 3159,
+        "finishtime": 1805138207,
+        "won": 3632,
         "lost": 1607,
         "forfeited": 47
     },
