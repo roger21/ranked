@@ -1,5 +1,5 @@
 {
-    "date": 1797293401000,
+    "date": 1797294001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -3211,20 +3211,6 @@
                     "ochange": -14,
                     "time": 591475,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792973417000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "253b53d832ab4bafb5ee0308d5164ccf",
-                    "elo": 2461,
-                    "change": 11,
-                    "oelo": 2188,
-                    "ochange": -11,
-                    "time": 242539,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
@@ -46063,20 +46049,6 @@
                     "ochange": 22,
                     "time": 490521,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792973417000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "635f35ee69ed4f0c94ff26ece4818956",
-                    "elo": 2188,
-                    "change": -11,
-                    "oelo": 2461,
-                    "ochange": 11,
-                    "time": 242539,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
@@ -102776,20 +102748,6 @@
                     "time": 458112,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1792973700000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "cbc4685f701c49319fb424430604b553",
-                    "elo": 2299,
-                    "change": 21,
-                    "oelo": 2291,
-                    "ochange": -21,
-                    "time": 531451,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -129424,20 +129382,6 @@
                     "oelo": 1875,
                     "ochange": -20,
                     "time": 570874,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1792973582000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "fdff6a3e88054664974dbcd30583fe81",
-                    "elo": 1898,
-                    "change": -16,
-                    "oelo": 2049,
-                    "ochange": 16,
-                    "time": 675283,
                     "forfeited": false,
                     "decayed": false
                 }
