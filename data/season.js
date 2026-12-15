@@ -1,5 +1,5 @@
 {
-    "date": 1797343201000,
+    "date": 1797343801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -22279,22 +22279,36 @@
             "uuid": "70eb9286e3e24153a8b37c8f884f1292",
             "stats": {
                 "rank": 8,
-                "elo": 2457,
+                "elo": 2467,
                 "top": 2563,
                 "points": 118,
                 "pb": 418084,
-                "current": 0,
+                "current": 1,
                 "streak": 14,
-                "matches": 314,
-                "playtime": 170400405,
+                "matches": 315,
+                "playtime": 170662619,
                 "finished": 176,
                 "finishtime": 99880997,
-                "won": 207,
+                "won": 208,
                 "lost": 105,
                 "forfeited": 9
             },
             "country": "ua",
             "matches": [
+                {
+                    "date": 1797343602000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "BRIDGE",
+                    "result": "won",
+                    "opponent": "529c478ae270415ba12044771a99249a",
+                    "elo": 2467,
+                    "change": 10,
+                    "oelo": 2157,
+                    "ochange": -10,
+                    "time": 262214,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1797343130000,
                     "type": "RUINED_PORTAL",
@@ -79838,20 +79852,6 @@
                     "oelo": 2344,
                     "ochange": -26,
                     "time": 474465,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793023644000,
-                    "type": "VILLAGE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "d7d0b271136647fea7398a444ab51c13",
-                    "elo": 2205,
-                    "change": -29,
-                    "oelo": 1979,
-                    "ochange": 29,
-                    "time": 553457,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -170834,20 +170834,6 @@
                     "oelo": 1873,
                     "ochange": -20,
                     "time": 527013,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793023536000,
-                    "type": "SHIPWRECK",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "02444f2a09e74ab68767d43e5e5afc17",
-                    "elo": 1904,
-                    "change": 21,
-                    "oelo": 1879,
-                    "ochange": -21,
-                    "time": 559726,
                     "forfeited": false,
                     "decayed": false
                 }
