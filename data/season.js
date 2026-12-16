@@ -1,5 +1,5 @@
 {
-    "date": 1797394201000,
+    "date": 1797395401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -96532,20 +96532,6 @@
                     "time": 610862,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1793074868000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "084b148c356844e68f45591c4afa9ea4",
-                    "elo": 2238,
-                    "change": 11,
-                    "oelo": 1944,
-                    "ochange": -11,
-                    "time": 619853,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -132185,7 +132171,7 @@
             "uuid": "7c92678742eb4e819f3122017697ae3d",
             "stats": {
                 "rank": 35,
-                "elo": 2295,
+                "elo": 2290,
                 "top": 2440,
                 "points": 115,
                 "pb": 372595,
@@ -132201,6 +132187,20 @@
             },
             "country": "hk",
             "matches": [
+                {
+                    "date": 1797395308000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2290,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1797308906000,
                     "type": null,
