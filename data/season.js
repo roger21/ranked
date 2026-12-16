@@ -1,5 +1,5 @@
 {
-    "date": 1797391201000,
+    "date": 1797391801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -5943,22 +5943,36 @@
             "uuid": "a54e3bc4c6354b07a236b81efbcfe791",
             "stats": {
                 "rank": 3,
-                "elo": 2569,
+                "elo": 2577,
                 "top": 2699,
                 "points": 159,
                 "pb": 342766,
-                "current": 2,
+                "current": 3,
                 "streak": 20,
-                "matches": 536,
-                "playtime": 286252162,
-                "finished": 352,
-                "finishtime": 188115728,
-                "won": 370,
+                "matches": 537,
+                "playtime": 286880163,
+                "finished": 353,
+                "finishtime": 188743729,
+                "won": 371,
                 "lost": 161,
                 "forfeited": 6
             },
             "country": "us",
             "matches": [
+                {
+                    "date": 1797391566000,
+                    "type": "VILLAGE",
+                    "bastion": "HOUSING",
+                    "result": "won",
+                    "opponent": "be4ad7e999e14a74974d47ac650062a3",
+                    "elo": 2577,
+                    "change": 8,
+                    "oelo": 2155,
+                    "ochange": -8,
+                    "time": 628001,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797390716000,
                     "type": "BURIED_TREASURE",
@@ -112896,20 +112910,6 @@
                     "time": 545871,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1793071498000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "fe10b6edfc3a460a83d637fc8e008751",
-                    "elo": 2441,
-                    "change": 6,
-                    "oelo": 1961,
-                    "ochange": -6,
-                    "time": 464503,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -127501,7 +127501,7 @@
             "uuid": "849c693ddbd74a39b7d7d2025667afa6",
             "stats": {
                 "rank": 34,
-                "elo": 2310,
+                "elo": 2305,
                 "top": 2320,
                 "points": 20,
                 "pb": 418194,
@@ -127517,6 +127517,20 @@
             },
             "country": "vn",
             "matches": [
+                {
+                    "date": 1797391768000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2305,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1796743710000,
                     "type": "BURIED_TREASURE",
@@ -161710,20 +161724,6 @@
                     "oelo": 2025,
                     "ochange": -13,
                     "time": 829401,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793071419000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "084b148c356844e68f45591c4afa9ea4",
-                    "elo": 2244,
-                    "change": 12,
-                    "oelo": 1980,
-                    "ochange": -12,
-                    "time": 542324,
                     "forfeited": false,
                     "decayed": false
                 }
