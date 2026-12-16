@@ -1,5 +1,5 @@
 {
-    "date": 1797415201000,
+    "date": 1797415801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -182274,20 +182274,6 @@
                     "oelo": 2093,
                     "ochange": -23,
                     "time": 569500,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793095789000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "161cd5db62394b4f9b39086717003ce1",
-                    "elo": 2045,
-                    "change": 13,
-                    "oelo": 1817,
-                    "ochange": -13,
-                    "time": 690797,
                     "forfeited": false,
                     "decayed": false
                 }
