@@ -1,5 +1,5 @@
 {
-    "date": 1797390601000,
+    "date": 1797391201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -5943,22 +5943,36 @@
             "uuid": "a54e3bc4c6354b07a236b81efbcfe791",
             "stats": {
                 "rank": 3,
-                "elo": 2562,
+                "elo": 2569,
                 "top": 2699,
                 "points": 159,
                 "pb": 342766,
-                "current": 1,
+                "current": 2,
                 "streak": 20,
-                "matches": 535,
-                "playtime": 285665311,
-                "finished": 351,
-                "finishtime": 187528877,
-                "won": 369,
+                "matches": 536,
+                "playtime": 286252162,
+                "finished": 352,
+                "finishtime": 188115728,
+                "won": 370,
                 "lost": 161,
                 "forfeited": 6
             },
             "country": "us",
             "matches": [
+                {
+                    "date": 1797390716000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "40c422d462fe45e287d74f1da77eaf3e",
+                    "elo": 2569,
+                    "change": 7,
+                    "oelo": 2128,
+                    "ochange": -7,
+                    "time": 586851,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797389207000,
                     "type": "VILLAGE",
@@ -174713,20 +174727,6 @@
                     "ochange": 26,
                     "time": 336342,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1793070773000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "084b148c356844e68f45591c4afa9ea4",
-                    "elo": 2015,
-                    "change": 21,
-                    "oelo": 1992,
-                    "ochange": -21,
-                    "time": 626350,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
