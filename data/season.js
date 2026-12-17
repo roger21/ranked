@@ -1,5 +1,5 @@
 {
-    "date": 1797494401000,
+    "date": 1797495001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -5649,22 +5649,36 @@
             "uuid": "a54e3bc4c6354b07a236b81efbcfe791",
             "stats": {
                 "rank": 3,
-                "elo": 2549,
+                "elo": 2556,
                 "top": 2699,
                 "points": 159,
                 "pb": 342766,
-                "current": 3,
+                "current": 4,
                 "streak": 20,
-                "matches": 569,
-                "playtime": 303948046,
-                "finished": 374,
-                "finishtime": 199952015,
-                "won": 394,
+                "matches": 570,
+                "playtime": 304483716,
+                "finished": 375,
+                "finishtime": 200487685,
+                "won": 395,
                 "lost": 169,
                 "forfeited": 6
             },
             "country": "us",
             "matches": [
+                {
+                    "date": 1797494802000,
+                    "type": "VILLAGE",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "c32cdd142a0147dcb91771319d745194",
+                    "elo": 2556,
+                    "change": 7,
+                    "oelo": 2090,
+                    "ochange": -7,
+                    "time": 535670,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797494064000,
                     "type": "VILLAGE",
