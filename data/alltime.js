@@ -139,12 +139,12 @@
         },
         "pb": 379698,
         "streak": 16,
-        "matches": 5363,
-        "playtime": 2956840525,
+        "matches": 5364,
+        "playtime": 2957364248,
         "finished": 2187,
         "finishtime": 1360200027,
         "won": 2735,
-        "lost": 2453,
+        "lost": 2454,
         "forfeited": 923
     },
     "05e776cf6ba44967adc596119cf73502": {
@@ -235,11 +235,11 @@
         },
         "pb": 407480,
         "streak": 13,
-        "matches": 10056,
-        "playtime": 6717652620,
+        "matches": 10057,
+        "playtime": 6718237318,
         "finished": 3486,
         "finishtime": 2493970209,
-        "won": 4846,
+        "won": 4847,
         "lost": 4558,
         "forfeited": 417
     },
@@ -1511,12 +1511,12 @@
         },
         "pb": 331951,
         "streak": 17,
-        "matches": 23957,
-        "playtime": 14635101992,
+        "matches": 23958,
+        "playtime": 14635766650,
         "finished": 10557,
         "finishtime": 6913761289,
         "won": 13111,
-        "lost": 10507,
+        "lost": 10508,
         "forfeited": 1201
     },
     "3910d98bea254b488a10d6e91e469f7e": {
@@ -2258,12 +2258,12 @@
             "12": 155
         },
         "pb": 341507,
-        "streak": 21,
-        "matches": 5846,
-        "playtime": 3202863288,
-        "finished": 2657,
-        "finishtime": 1618851041,
-        "won": 3214,
+        "streak": 22,
+        "matches": 5847,
+        "playtime": 3203368593,
+        "finished": 2658,
+        "finishtime": 1619356346,
+        "won": 3215,
         "lost": 2483,
         "forfeited": 1169
     },
@@ -2369,12 +2369,12 @@
         },
         "pb": 391295,
         "streak": 16,
-        "matches": 7748,
-        "playtime": 4638977089,
+        "matches": 7749,
+        "playtime": 4639482394,
         "finished": 3562,
         "finishtime": 2289231357,
         "won": 4302,
-        "lost": 3314,
+        "lost": 3315,
         "forfeited": 691
     },
     "554b53dfe17f43bdb792e1f5069c2887": {
@@ -3671,11 +3671,11 @@
         },
         "pb": 404297,
         "streak": 14,
-        "matches": 10779,
-        "playtime": 6199629888,
-        "finished": 4080,
-        "finishtime": 2744544084,
-        "won": 5405,
+        "matches": 10780,
+        "playtime": 6200294546,
+        "finished": 4081,
+        "finishtime": 2745208742,
+        "won": 5406,
         "lost": 5068,
         "forfeited": 2455
     },
@@ -5731,7 +5731,7 @@
             "9": 2183,
             "10": 2129,
             "11": 2120,
-            "12": 1734
+            "12": 1749
         },
         "points": {
             "1": 0,
@@ -5749,11 +5749,11 @@
         },
         "pb": 418665,
         "streak": 14,
-        "matches": 5474,
-        "playtime": 3319055730,
-        "finished": 1961,
-        "finishtime": 1345276245,
-        "won": 2740,
+        "matches": 5475,
+        "playtime": 3319705693,
+        "finished": 1962,
+        "finishtime": 1345926208,
+        "won": 2741,
         "lost": 2449,
         "forfeited": 920
     },
@@ -6502,7 +6502,7 @@
         "top": {
             "10": 1968,
             "11": 2306,
-            "12": 2377
+            "12": 2396
         },
         "points": {
             "10": 0,
@@ -6511,11 +6511,11 @@
         },
         "pb": 364881,
         "streak": 10,
-        "matches": 1631,
-        "playtime": 1145158021,
-        "finished": 693,
-        "finishtime": 500781274,
-        "won": 867,
+        "matches": 1632,
+        "playtime": 1145681744,
+        "finished": 694,
+        "finishtime": 501304997,
+        "won": 868,
         "lost": 672,
         "forfeited": 103
     },
@@ -6577,13 +6577,13 @@
         },
         "pb": 402193,
         "streak": 11,
-        "matches": 8470,
-        "playtime": 4954404366,
+        "matches": 8471,
+        "playtime": 4954989064,
         "finished": 3013,
         "finishtime": 2045001441,
         "won": 4181,
-        "lost": 4000,
-        "forfeited": 1928
+        "lost": 4001,
+        "forfeited": 1929
     },
     "f0103fdd182548828ba66883fdd05214": {
         "country": "au",
