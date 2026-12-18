@@ -1,5 +1,5 @@
 {
-    "date": 1797568201000,
+    "date": 1797568801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -38334,20 +38334,6 @@
                     "oelo": 1955,
                     "ochange": -19,
                     "time": 593906,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793248366000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "802d65e080a24e049b6d205f84aed2a3",
-                    "elo": 1994,
-                    "change": 15,
-                    "oelo": 1837,
-                    "ochange": -15,
-                    "time": 478997,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -95786,15 +95772,15 @@
         {
             "uuid": "be4ad7e999e14a74974d47ac650062a3",
             "stats": {
-                "rank": 29,
-                "elo": 2326,
+                "rank": 30,
+                "elo": 2323,
                 "top": 2338,
                 "points": 21,
                 "pb": 410730,
                 "current": 0,
                 "streak": 10,
-                "matches": 490,
-                "playtime": 263269307,
+                "matches": 491,
+                "playtime": 263769412,
                 "finished": 245,
                 "finishtime": 137672078,
                 "won": 274,
@@ -95803,6 +95789,20 @@
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1797568601000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "TREASURE",
+                    "result": "draw",
+                    "opponent": "addd890764404097b3f12acdde2adf33",
+                    "elo": 2323,
+                    "change": -3,
+                    "oelo": 2063,
+                    "ochange": 3,
+                    "time": 500105,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1797567761000,
                     "type": "BURIED_TREASURE",
