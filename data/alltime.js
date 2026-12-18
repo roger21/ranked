@@ -69,11 +69,11 @@
         },
         "pb": 416164,
         "streak": 12,
-        "matches": 9811,
-        "playtime": 6301377716,
-        "finished": 3609,
-        "finishtime": 2600253232,
-        "won": 4907,
+        "matches": 9812,
+        "playtime": 6301938756,
+        "finished": 3610,
+        "finishtime": 2600814272,
+        "won": 4908,
         "lost": 4578,
         "forfeited": 954
     },
@@ -2121,7 +2121,7 @@
             "9": 2029,
             "10": 2298,
             "11": 2113,
-            "12": 2225
+            "12": 2238
         },
         "points": {
             "1": 0,
@@ -2139,11 +2139,11 @@
         },
         "pb": 412260,
         "streak": 11,
-        "matches": 5348,
-        "playtime": 3255057875,
-        "finished": 1949,
-        "finishtime": 1379918460,
-        "won": 2665,
+        "matches": 5349,
+        "playtime": 3255623113,
+        "finished": 1950,
+        "finishtime": 1380483698,
+        "won": 2666,
         "lost": 2321,
         "forfeited": 599
     },
@@ -2369,12 +2369,12 @@
         },
         "pb": 391295,
         "streak": 16,
-        "matches": 7768,
-        "playtime": 4650566348,
+        "matches": 7769,
+        "playtime": 4651043826,
         "finished": 3570,
         "finishtime": 2294100969,
         "won": 4310,
-        "lost": 3325,
+        "lost": 3326,
         "forfeited": 693
     },
     "554b53dfe17f43bdb792e1f5069c2887": {
@@ -5433,7 +5433,7 @@
             "9": 2487,
             "10": 2555,
             "11": 2425,
-            "12": 2500
+            "12": 2512
         },
         "points": {
             "1": 0,
@@ -5451,11 +5451,11 @@
         },
         "pb": 390896,
         "streak": 18,
-        "matches": 8228,
-        "playtime": 4581528320,
-        "finished": 3700,
-        "finishtime": 2325156730,
-        "won": 4542,
+        "matches": 8229,
+        "playtime": 4582005798,
+        "finished": 3701,
+        "finishtime": 2325634208,
+        "won": 4543,
         "lost": 3442,
         "forfeited": 1541
     },
