@@ -1,5 +1,5 @@
 {
-    "date": 1797594001000,
+    "date": 1797594601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -5024,20 +5024,6 @@
                     "oelo": 2029,
                     "ochange": -7,
                     "time": 556220,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793274034000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "ea2b3799645743df906350b7110d21e7",
-                    "elo": 2490,
-                    "change": 8,
-                    "oelo": 2096,
-                    "ochange": -8,
-                    "time": 495365,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -32893,20 +32879,6 @@
                     "ochange": 1,
                     "time": 607797,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1793274034000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "ac601ce7376f49cea7ce14cd577dac85",
-                    "elo": 2096,
-                    "change": -8,
-                    "oelo": 2490,
-                    "ochange": 8,
-                    "time": 495365,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -157390,20 +157362,6 @@
                     "time": 562096,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1793274070000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "71c9bd85da3549c28e70e981debcd40e",
-                    "elo": 2181,
-                    "change": -29,
-                    "oelo": 1967,
-                    "ochange": 29,
-                    "time": 638753,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -159043,7 +159001,7 @@
             "uuid": "92b63a39b36a445fa94c77ae212dcea3",
             "stats": {
                 "rank": 48,
-                "elo": 2253,
+                "elo": 2248,
                 "top": 2423,
                 "points": 84,
                 "pb": 407068,
@@ -159059,6 +159017,20 @@
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1797594333000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2248,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1797507931000,
                     "type": null,
@@ -161542,7 +161514,7 @@
         {
             "uuid": "fb3520bced8844608f28d85510f601ed",
             "stats": {
-                "rank": 49,
+                "rank": 48,
                 "elo": 2248,
                 "top": 2284,
                 "points": 0,
