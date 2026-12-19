@@ -1,5 +1,5 @@
 {
-    "date": 1797693001000,
+    "date": 1797693601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -26830,20 +26830,6 @@
                     "oelo": 2311,
                     "ochange": 17,
                     "time": 574912,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793373297000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "9589914cf31a420bbcb07cd0768eec28",
-                    "elo": 2218,
-                    "change": -25,
-                    "oelo": 2116,
-                    "ochange": 25,
-                    "time": 593187,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -62702,20 +62688,6 @@
                     "oelo": 2016,
                     "ochange": -12,
                     "time": 542267,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793373045000,
-                    "type": "VILLAGE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "681679a877ef413c97da63162e835935",
-                    "elo": 2270,
-                    "change": 15,
-                    "oelo": 2093,
-                    "ochange": -15,
-                    "time": 522102,
                     "forfeited": false,
                     "decayed": false
                 }
