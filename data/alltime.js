@@ -103,13 +103,13 @@
         },
         "pb": 415093,
         "streak": 13,
-        "matches": 3612,
-        "playtime": 2290323765,
-        "finished": 1235,
-        "finishtime": 880459190,
-        "won": 1740,
-        "lost": 1610,
-        "forfeited": 441
+        "matches": 3614,
+        "playtime": 2291135454,
+        "finished": 1236,
+        "finishtime": 881056354,
+        "won": 1741,
+        "lost": 1611,
+        "forfeited": 442
     },
     "048de51800794a208de7f01652513c32": {
         "country": null,
@@ -713,7 +713,7 @@
             "9": 2480,
             "10": 2602,
             "11": 2554,
-            "12": 2511
+            "12": 2519
         },
         "points": {
             "1": 0,
@@ -731,11 +731,11 @@
         },
         "pb": 384588,
         "streak": 23,
-        "matches": 5249,
-        "playtime": 3079210384,
-        "finished": 2614,
-        "finishtime": 1601276926,
-        "won": 3144,
+        "matches": 5250,
+        "playtime": 3079914908,
+        "finished": 2615,
+        "finishtime": 1601981450,
+        "won": 3145,
         "lost": 1963,
         "forfeited": 61
     },
@@ -1511,12 +1511,12 @@
         },
         "pb": 331951,
         "streak": 17,
-        "matches": 24025,
-        "playtime": 14675071044,
+        "matches": 24026,
+        "playtime": 14675775568,
         "finished": 10583,
         "finishtime": 6929247698,
         "won": 13143,
-        "lost": 10543,
+        "lost": 10544,
         "forfeited": 1201
     },
     "3910d98bea254b488a10d6e91e469f7e": {
@@ -5938,7 +5938,7 @@
             "9": 2203,
             "10": 2309,
             "11": 2097,
-            "12": 2219
+            "12": 2244
         },
         "points": {
             "2": 0,
@@ -5955,11 +5955,11 @@
         },
         "pb": 421919,
         "streak": 11,
-        "matches": 5369,
-        "playtime": 3660932819,
-        "finished": 1940,
-        "finishtime": 1447782238,
-        "won": 2740,
+        "matches": 5370,
+        "playtime": 3661707861,
+        "finished": 1941,
+        "finishtime": 1448557280,
+        "won": 2741,
         "lost": 2464,
         "forfeited": 249
     },
