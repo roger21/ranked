@@ -1,5 +1,5 @@
 {
-    "date": 1797676201000,
+    "date": 1797676801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -4725,22 +4725,36 @@
             "uuid": "17e787d1d6374f818b294f2319db370d",
             "stats": {
                 "rank": 3,
-                "elo": 2617,
-                "top": 2617,
+                "elo": 2625,
+                "top": 2625,
                 "points": 117,
                 "pb": 413013,
-                "current": 9,
+                "current": 10,
                 "streak": 12,
-                "matches": 557,
-                "playtime": 301918045,
-                "finished": 301,
-                "finishtime": 168290762,
-                "won": 337,
+                "matches": 558,
+                "playtime": 302521705,
+                "finished": 302,
+                "finishtime": 168894422,
+                "won": 338,
                 "lost": 212,
                 "forfeited": 0
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1797676564000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "BRIDGE",
+                    "result": "won",
+                    "opponent": "553414a2c89b4d6b8c0ba5bd89284508",
+                    "elo": 2625,
+                    "change": 8,
+                    "oelo": 2223,
+                    "ochange": -8,
+                    "time": 603660,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797675517000,
                     "type": "BURIED_TREASURE",
@@ -109583,7 +109597,7 @@
             "uuid": "7665f76f431b41c6b321bea16aff913b",
             "stats": {
                 "rank": 36,
-                "elo": 2311,
+                "elo": 2306,
                 "top": 2518,
                 "points": 115,
                 "pb": 379295,
@@ -109599,6 +109613,20 @@
             },
             "country": null,
             "matches": [
+                {
+                    "date": 1797676836000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2306,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1797590433000,
                     "type": null,
