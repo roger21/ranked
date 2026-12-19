@@ -1,5 +1,5 @@
 {
-    "date": 1797696601000,
+    "date": 1797697201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -18637,20 +18637,6 @@
                     "ochange": 22,
                     "time": 467672,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1793377087000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "a162fe30a8074cc6b9600719bc5e5ed9",
-                    "elo": 2047,
-                    "change": -23,
-                    "oelo": 2012,
-                    "ochange": 23,
-                    "time": 642619,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -62550,20 +62536,6 @@
                     "time": 291532,
                     "forfeited": true,
                     "decayed": false
-                },
-                {
-                    "date": 1793377113000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "eb136e7e26124f8daa99e521da609135",
-                    "elo": 2256,
-                    "change": -26,
-                    "oelo": 2125,
-                    "ochange": 26,
-                    "time": 749191,
-                    "forfeited": true,
-                    "decayed": false
                 }
             ]
         },
@@ -70215,20 +70187,6 @@
                     "ochange": 24,
                     "time": 643379,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793377113000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "4cf401d7b9474756b06a653867d22fca",
-                    "elo": 2125,
-                    "change": 26,
-                    "oelo": 2256,
-                    "ochange": -26,
-                    "time": 749191,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
@@ -143258,23 +143216,37 @@
         {
             "uuid": "ed0605bc88fa411f8f1d530323efd867",
             "stats": {
-                "rank": 49,
-                "elo": 2237,
+                "rank": 58,
+                "elo": 2210,
                 "top": 2259,
                 "points": 4,
                 "pb": 418649,
                 "current": 0,
                 "streak": 12,
-                "matches": 2396,
-                "playtime": 1397259794,
+                "matches": 2397,
+                "playtime": 1397775274,
                 "finished": 1000,
                 "finishtime": 633412949,
                 "won": 1157,
-                "lost": 1138,
+                "lost": 1139,
                 "forfeited": 214
             },
             "country": "in",
             "matches": [
+                {
+                    "date": 1797697230000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "BRIDGE",
+                    "result": "lost",
+                    "opponent": "437bcdcd0e714c538830581517ec9861",
+                    "elo": 2210,
+                    "change": -27,
+                    "oelo": 2055,
+                    "ochange": 27,
+                    "time": 515480,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797696257000,
                     "type": "BURIED_TREASURE",
@@ -158582,7 +158554,7 @@
         {
             "uuid": "78a8ec9f99d34371b73decd2a78ff9b0",
             "stats": {
-                "rank": 50,
+                "rank": 49,
                 "elo": 2236,
                 "top": 2236,
                 "points": 0,
