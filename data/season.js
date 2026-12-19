@@ -1,5 +1,5 @@
 {
-    "date": 1797652801000,
+    "date": 1797653401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -20193,22 +20193,36 @@
             "uuid": "17e787d1d6374f818b294f2319db370d",
             "stats": {
                 "rank": 8,
-                "elo": 2486,
+                "elo": 2494,
                 "top": 2519,
                 "points": 117,
                 "pb": 413013,
-                "current": 1,
+                "current": 2,
                 "streak": 12,
-                "matches": 533,
-                "playtime": 288923046,
-                "finished": 281,
-                "finishtime": 157292961,
-                "won": 316,
+                "matches": 534,
+                "playtime": 289392728,
+                "finished": 282,
+                "finishtime": 157762643,
+                "won": 317,
                 "lost": 209,
                 "forfeited": 0
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1797653316000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "0388b80ebe6c4216b4a8305c0cd27894",
+                    "elo": 2494,
+                    "change": 8,
+                    "oelo": 2095,
+                    "ochange": -8,
+                    "time": 469682,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797652123000,
                     "type": "DESERT_TEMPLE",
