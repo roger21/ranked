@@ -1,5 +1,5 @@
 {
-    "date": 1797886201000,
+    "date": 1797886801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -29038,20 +29038,6 @@
                     "time": 477448,
                     "forfeited": true,
                     "decayed": false
-                },
-                {
-                    "date": 1793566314000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "eb136e7e26124f8daa99e521da609135",
-                    "elo": 2171,
-                    "change": 22,
-                    "oelo": 2187,
-                    "ochange": -22,
-                    "time": 676513,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -32609,22 +32595,36 @@
             "uuid": "aa5a894a4d5340f49683fdfd1ea9c523",
             "stats": {
                 "rank": 13,
-                "elo": 2438,
-                "top": 2438,
+                "elo": 2451,
+                "top": 2451,
                 "points": 90,
                 "pb": 414902,
-                "current": 5,
+                "current": 6,
                 "streak": 11,
-                "matches": 180,
-                "playtime": 97272332,
-                "finished": 113,
-                "finishtime": 60505414,
-                "won": 125,
+                "matches": 181,
+                "playtime": 97826046,
+                "finished": 114,
+                "finishtime": 61059128,
+                "won": 126,
                 "lost": 51,
                 "forfeited": 1
             },
             "country": "no",
             "matches": [
+                {
+                    "date": 1797886623000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "048de51800794a208de7f01652513c32",
+                    "elo": 2451,
+                    "change": 13,
+                    "oelo": 2223,
+                    "ochange": -13,
+                    "time": 553714,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797885830000,
                     "type": "RUINED_PORTAL",
@@ -59278,20 +59278,6 @@
                     "oelo": 2069,
                     "ochange": 25,
                     "time": 571494,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793566314000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "3b01d4b4fef14f178b75f05c04dd34ef",
-                    "elo": 2187,
-                    "change": -22,
-                    "oelo": 2171,
-                    "ochange": 22,
-                    "time": 676513,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -168926,23 +168912,37 @@
         {
             "uuid": "26c82339872246c489bf285760ca1af3",
             "stats": {
-                "rank": 48,
-                "elo": 2258,
+                "rank": 51,
+                "elo": 2236,
                 "top": 2379,
                 "points": 17,
                 "pb": 426014,
                 "current": 0,
                 "streak": 9,
-                "matches": 453,
-                "playtime": 258423403,
+                "matches": 454,
+                "playtime": 259071067,
                 "finished": 215,
                 "finishtime": 127400823,
                 "won": 248,
-                "lost": 200,
+                "lost": 201,
                 "forfeited": 0
             },
             "country": "cx",
             "matches": [
+                {
+                    "date": 1797886860000,
+                    "type": "VILLAGE",
+                    "bastion": "STABLES",
+                    "result": "lost",
+                    "opponent": "2fe70934e7be458dba747c4ac830391c",
+                    "elo": 2236,
+                    "change": -22,
+                    "oelo": 2233,
+                    "ochange": 22,
+                    "time": 647664,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797886075000,
                     "type": "RUINED_PORTAL",
@@ -173918,7 +173918,7 @@
         {
             "uuid": "fe6771646c5d43c1b713023fb69c10c6",
             "stats": {
-                "rank": 49,
+                "rank": 48,
                 "elo": 2253,
                 "top": 2268,
                 "points": 0,
@@ -174850,7 +174850,7 @@
         {
             "uuid": "aa756a8da9784c16b9496f5f5fcaba09",
             "stats": {
-                "rank": 50,
+                "rank": 49,
                 "elo": 2246,
                 "top": 2252,
                 "points": 16,
