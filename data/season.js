@@ -1,5 +1,5 @@
 {
-    "date": 1797830401000,
+    "date": 1797831001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -29073,22 +29073,36 @@
             "uuid": "be4ad7e999e14a74974d47ac650062a3",
             "stats": {
                 "rank": 12,
-                "elo": 2431,
-                "top": 2431,
+                "elo": 2442,
+                "top": 2442,
                 "points": 21,
                 "pb": 408708,
-                "current": 5,
+                "current": 6,
                 "streak": 10,
-                "matches": 531,
-                "playtime": 285721116,
-                "finished": 270,
-                "finishtime": 151005595,
-                "won": 299,
+                "matches": 532,
+                "playtime": 286245804,
+                "finished": 271,
+                "finishtime": 151530283,
+                "won": 300,
                 "lost": 220,
                 "forfeited": 31
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1797830426000,
+                    "type": "VILLAGE",
+                    "bastion": "HOUSING",
+                    "result": "won",
+                    "opponent": "9a9351160fc64abd8a0de22a97f46298",
+                    "elo": 2442,
+                    "change": 11,
+                    "oelo": 2166,
+                    "ochange": -11,
+                    "time": 524688,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1797829487000,
                     "type": "VILLAGE",
