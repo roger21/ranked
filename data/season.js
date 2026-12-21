@@ -1,11 +1,11 @@
 {
-    "date": 1797841201000,
+    "date": 1797841801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
             "stats": {
                 "rank": 1,
-                "elo": 2793,
+                "elo": 2788,
                 "top": 2817,
                 "points": 0,
                 "pb": 343522,
@@ -21,6 +21,20 @@
             },
             "country": "gb",
             "matches": [
+                {
+                    "date": 1797841360000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2788,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1797193342000,
                     "type": "RUINED_PORTAL",
@@ -146496,20 +146510,6 @@
                     "oelo": 1839,
                     "ochange": -14,
                     "time": 783601,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793521767000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "97559a8303d44690b85db9e1e1f6764f",
-                    "elo": 2034,
-                    "change": 19,
-                    "oelo": 1976,
-                    "ochange": -19,
-                    "time": 530442,
                     "forfeited": false,
                     "decayed": false
                 }
