@@ -6755,13 +6755,13 @@
         },
         "pb": 455391,
         "streak": 11,
-        "matches": 4584,
-        "playtime": 3024445307,
+        "matches": 4585,
+        "playtime": 3024746740,
         "finished": 1739,
         "finishtime": 1319183508,
         "won": 2398,
-        "lost": 2080,
-        "forfeited": 547
+        "lost": 2081,
+        "forfeited": 548
     },
     "fb2bd99d6f664e7b96cc6a24834b9a76": {
         "country": "ar",
