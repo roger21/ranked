@@ -159,11 +159,11 @@
         },
         "pb": 401663,
         "streak": 22,
-        "matches": 346,
-        "playtime": 192028077,
-        "finished": 162,
-        "finishtime": 94516287,
-        "won": 197,
+        "matches": 347,
+        "playtime": 192638314,
+        "finished": 163,
+        "finishtime": 95126524,
+        "won": 198,
         "lost": 140,
         "forfeited": 25
     },
@@ -2995,12 +2995,12 @@
         },
         "pb": 352809,
         "streak": 13,
-        "matches": 9519,
-        "playtime": 5953018342,
+        "matches": 9520,
+        "playtime": 5953628579,
         "finished": 3601,
         "finishtime": 2496421770,
         "won": 4846,
-        "lost": 4333,
+        "lost": 4334,
         "forfeited": 878
     },
     "736dbdc44a3e452fa489f5344565835e": {
@@ -4993,7 +4993,7 @@
             "9": 2523,
             "10": 2607,
             "11": 2621,
-            "12": 2721
+            "12": 2725
         },
         "points": {
             "1": 0,
@@ -5011,11 +5011,11 @@
         },
         "pb": 375933,
         "streak": 19,
-        "matches": 7051,
-        "playtime": 4392065986,
-        "finished": 3033,
-        "finishtime": 1965496713,
-        "won": 3913,
+        "matches": 7052,
+        "playtime": 4392584456,
+        "finished": 3034,
+        "finishtime": 1966015183,
+        "won": 3914,
         "lost": 2885,
         "forfeited": 285
     },
@@ -5581,7 +5581,7 @@
             "9": 2228,
             "10": 2299,
             "11": 2262,
-            "12": 2327
+            "12": 2340
         },
         "points": {
             "1": 0,
@@ -5599,11 +5599,11 @@
         },
         "pb": 389334,
         "streak": 13,
-        "matches": 4184,
-        "playtime": 2583774044,
-        "finished": 1836,
-        "finishtime": 1229065980,
-        "won": 2292,
+        "matches": 4185,
+        "playtime": 2584254029,
+        "finished": 1837,
+        "finishtime": 1229545965,
+        "won": 2293,
         "lost": 1788,
         "forfeited": 271
     },
