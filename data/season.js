@@ -1,5 +1,5 @@
 {
-    "date": 1797996601000,
+    "date": 1797997201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -44311,7 +44311,7 @@
             "uuid": "70eb9286e3e24153a8b37c8f884f1292",
             "stats": {
                 "rank": 18,
-                "elo": 2391,
+                "elo": 2386,
                 "top": 2563,
                 "points": 118,
                 "pb": 418084,
@@ -44327,6 +44327,20 @@
             },
             "country": "ua",
             "matches": [
+                {
+                    "date": 1797997004000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2386,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1797348950000,
                     "type": "DESERT_TEMPLE",
