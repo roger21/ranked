@@ -1,5 +1,5 @@
 {
-    "date": 1798011601000,
+    "date": 1798012201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -73151,20 +73151,6 @@
                     "ochange": 19,
                     "time": 608135,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793692179000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "BRIDGE",
-                    "result": "draw",
-                    "opponent": "c32cdd142a0147dcb91771319d745194",
-                    "elo": 2125,
-                    "change": 0,
-                    "oelo": 2149,
-                    "ochange": 0,
-                    "time": 581492,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
