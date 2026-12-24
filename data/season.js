@@ -1,5 +1,5 @@
 {
-    "date": 1798087201000,
+    "date": 1798087801000,
     "players": [
         {
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
@@ -26881,22 +26881,36 @@
             "uuid": "2fe70934e7be458dba747c4ac830391c",
             "stats": {
                 "rank": 11,
-                "elo": 2490,
-                "top": 2490,
+                "elo": 2508,
+                "top": 2508,
                 "points": 25,
                 "pb": 377854,
-                "current": 6,
+                "current": 7,
                 "streak": 7,
-                "matches": 435,
-                "playtime": 231808858,
-                "finished": 220,
-                "finishtime": 124660175,
-                "won": 253,
+                "matches": 436,
+                "playtime": 232362630,
+                "finished": 221,
+                "finishtime": 125213947,
+                "won": 254,
                 "lost": 171,
                 "forfeited": 40
             },
             "country": null,
             "matches": [
+                {
+                    "date": 1798087315000,
+                    "type": "SHIPWRECK",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "253b53d832ab4bafb5ee0308d5164ccf",
+                    "elo": 2508,
+                    "change": 18,
+                    "oelo": 2428,
+                    "ochange": -18,
+                    "time": 553772,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798086624000,
                     "type": "SHIPWRECK",
@@ -35095,22 +35109,36 @@
             "uuid": "253b53d832ab4bafb5ee0308d5164ccf",
             "stats": {
                 "rank": 14,
-                "elo": 2446,
+                "elo": 2428,
                 "top": 2523,
                 "points": 138,
                 "pb": 365637,
                 "current": 0,
                 "streak": 12,
-                "matches": 789,
-                "playtime": 421935132,
+                "matches": 790,
+                "playtime": 422488904,
                 "finished": 407,
                 "finishtime": 227738029,
                 "won": 460,
-                "lost": 312,
+                "lost": 313,
                 "forfeited": 32
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1798087315000,
+                    "type": "SHIPWRECK",
+                    "bastion": "STABLES",
+                    "result": "lost",
+                    "opponent": "2fe70934e7be458dba747c4ac830391c",
+                    "elo": 2428,
+                    "change": -18,
+                    "oelo": 2508,
+                    "ochange": 18,
+                    "time": 553772,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798086602000,
                     "type": "VILLAGE",
@@ -36418,7 +36446,7 @@
         {
             "uuid": "41d79a18ef5540d6bb3d68634f06a3b1",
             "stats": {
-                "rank": 15,
+                "rank": 14,
                 "elo": 2428,
                 "top": 2534,
                 "points": 105,
@@ -73604,20 +73632,6 @@
                     "oelo": 1993,
                     "ochange": -9,
                     "time": 558556,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793767491000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "e4808bc3e1e347988cbb59b55d723e0f",
-                    "elo": 2348,
-                    "change": 11,
-                    "oelo": 2044,
-                    "ochange": -11,
-                    "time": 459788,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -169222,20 +169236,6 @@
                     "oelo": 2095,
                     "ochange": -23,
                     "time": 568203,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793767491000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "4cf401d7b9474756b06a653867d22fca",
-                    "elo": 2044,
-                    "change": -11,
-                    "oelo": 2348,
-                    "ochange": 11,
-                    "time": 459788,
                     "forfeited": false,
                     "decayed": false
                 }
