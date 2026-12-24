@@ -1,5 +1,5 @@
 {
-    "date": 1798134001000,
+    "date": 1798134601000,
     "players": [
         {
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
@@ -18356,20 +18356,6 @@
                     "oelo": 2300,
                     "ochange": 19,
                     "time": 618612,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793814370000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "7665f76f431b41c6b321bea16aff913b",
-                    "elo": 2262,
-                    "change": -15,
-                    "oelo": 2428,
-                    "ochange": 15,
-                    "time": 572809,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -101186,20 +101172,6 @@
                     "time": 0,
                     "forfeited": true,
                     "decayed": true
-                },
-                {
-                    "date": 1793814370000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "3b01d4b4fef14f178b75f05c04dd34ef",
-                    "elo": 2428,
-                    "change": 15,
-                    "oelo": 2262,
-                    "ochange": -15,
-                    "time": 572809,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -107128,20 +107100,6 @@
                     "oelo": 2209,
                     "ochange": -26,
                     "time": 600612,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793814149000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "625146b684804a29af2eaeb483a59ddf",
-                    "elo": 2068,
-                    "change": -14,
-                    "oelo": 2281,
-                    "ochange": 14,
-                    "time": 643906,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -118487,20 +118445,6 @@
                     "ochange": -22,
                     "time": 452866,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793814013000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "BRIDGE",
-                    "result": "draw",
-                    "opponent": "83518e9927244f319f7175f3ff7609a1",
-                    "elo": 1680,
-                    "change": -1,
-                    "oelo": 1632,
-                    "ochange": 1,
-                    "time": 715366,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
@@ -145942,20 +145886,6 @@
                     "time": 630883,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1793814132000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "25349f93cf194f3baeee93d024eccc21",
-                    "elo": 2121,
-                    "change": -16,
-                    "oelo": 2268,
-                    "ochange": 16,
-                    "time": 566374,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -154868,20 +154798,6 @@
                     "time": 575301,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1793814515000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "0d12da36204046c5860180ef92cddcdc",
-                    "elo": 2097,
-                    "change": 13,
-                    "oelo": 1875,
-                    "ochange": -13,
-                    "time": 587614,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -156792,20 +156708,6 @@
                     "oelo": 2243,
                     "ochange": -19,
                     "time": 618612,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793814149000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "eb136e7e26124f8daa99e521da609135",
-                    "elo": 2281,
-                    "change": 14,
-                    "oelo": 2068,
-                    "ochange": -14,
-                    "time": 643906,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -159566,20 +159468,6 @@
                     "oelo": 2016,
                     "ochange": 29,
                     "time": 583350,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793814132000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "e811fb301b1a41ea81c1f481ea93c3be",
-                    "elo": 2268,
-                    "change": 16,
-                    "oelo": 2121,
-                    "ochange": -16,
-                    "time": 566374,
                     "forfeited": false,
                     "decayed": false
                 }
