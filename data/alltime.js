@@ -1121,12 +1121,12 @@
         },
         "pb": 409669,
         "streak": 14,
-        "matches": 4068,
-        "playtime": 2658659114,
+        "matches": 4069,
+        "playtime": 2659185068,
         "finished": 1680,
         "finishtime": 1197485293,
         "won": 2189,
-        "lost": 1796,
+        "lost": 1797,
         "forfeited": 198
     },
     "2988fcfbc6b141a497faa915e13b6592": {
