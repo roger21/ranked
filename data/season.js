@@ -1,5 +1,5 @@
 {
-    "date": 1798071001000,
+    "date": 1798071601000,
     "players": [
         {
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
@@ -17657,34 +17657,6 @@
                     "ochange": -13,
                     "time": 474852,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1793751469000,
-                    "type": "SHIPWRECK",
-                    "bastion": "BRIDGE",
-                    "result": "lost",
-                    "opponent": "388533d5a2ad4b349a31db4738670a4b",
-                    "elo": 2275,
-                    "change": -22,
-                    "oelo": 2260,
-                    "ochange": 22,
-                    "time": 357071,
-                    "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1793751062000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "1ad3ce1d756144e2b967299789c28030",
-                    "elo": 2297,
-                    "change": 12,
-                    "oelo": 2029,
-                    "ochange": -12,
-                    "time": 583840,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -107659,20 +107631,6 @@
                     "ochange": -13,
                     "time": 630740,
                     "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793751469000,
-                    "type": "SHIPWRECK",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "3b01d4b4fef14f178b75f05c04dd34ef",
-                    "elo": 2260,
-                    "change": 22,
-                    "oelo": 2275,
-                    "ochange": -22,
-                    "time": 357071,
-                    "forfeited": true,
                     "decayed": false
                 }
             ]
