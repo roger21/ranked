@@ -1,5 +1,5 @@
 {
-    "date": 1798151401000,
+    "date": 1798152001000,
     "players": [
         {
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
@@ -17826,20 +17826,6 @@
                     "time": 271261,
                     "forfeited": true,
                     "decayed": false
-                },
-                {
-                    "date": 1793831588000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "485afd8d37a949c390ccdb9f1f1ff3c6",
-                    "elo": 2323,
-                    "change": 9,
-                    "oelo": 1976,
-                    "ochange": -9,
-                    "time": 528409,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -24107,20 +24093,6 @@
                     "ochange": -9,
                     "time": 240811,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1793831689000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "won",
-                    "opponent": "da5e15a7d3c04a84b432defd5a15c910",
-                    "elo": 2442,
-                    "change": 15,
-                    "oelo": 2259,
-                    "ochange": -15,
-                    "time": 479432,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -148701,20 +148673,6 @@
                     "ochange": 18,
                     "time": 271261,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1793831689000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "3c8757790ab0400b8b9e3936e0dd535b",
-                    "elo": 2259,
-                    "change": -15,
-                    "oelo": 2442,
-                    "ochange": 15,
-                    "time": 479432,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
