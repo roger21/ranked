@@ -143,11 +143,11 @@
         },
         "pb": 384080,
         "streak": 13,
-        "matches": 11525,
-        "playtime": 6474072674,
+        "matches": 11526,
+        "playtime": 6474647765,
         "finished": 4524,
         "finishtime": 2852410623,
-        "won": 5830,
+        "won": 5831,
         "lost": 5457,
         "forfeited": 2148
     },
@@ -1339,11 +1339,11 @@
         },
         "pb": 358323,
         "streak": 13,
-        "matches": 9418,
-        "playtime": 5462188004,
+        "matches": 9419,
+        "playtime": 5462604559,
         "finished": 3489,
         "finishtime": 2273305711,
-        "won": 4656,
+        "won": 4657,
         "lost": 4206,
         "forfeited": 1585
     },
@@ -1417,13 +1417,13 @@
         },
         "pb": 409378,
         "streak": 12,
-        "matches": 5593,
-        "playtime": 3406591133,
+        "matches": 5594,
+        "playtime": 3406906880,
         "finished": 2124,
         "finishtime": 1476350016,
         "won": 2803,
-        "lost": 2589,
-        "forfeited": 949
+        "lost": 2590,
+        "forfeited": 950
     },
     "3666a63719fd44ecaea931c0dcd9c0d9": {
         "country": null,
@@ -3337,13 +3337,13 @@
         },
         "pb": 374021,
         "streak": 14,
-        "matches": 14116,
-        "playtime": 7663825501,
+        "matches": 14118,
+        "playtime": 7664817147,
         "finished": 5058,
         "finishtime": 2985785884,
         "won": 6556,
-        "lost": 6251,
-        "forfeited": 3184
+        "lost": 6253,
+        "forfeited": 3186
     },
     "7b5563464fdf4757905e681040791ac0": {
         "country": "cn",
@@ -5545,13 +5545,13 @@
         },
         "pb": 383621,
         "streak": 10,
-        "matches": 4830,
-        "playtime": 2857881373,
+        "matches": 4831,
+        "playtime": 2858244630,
         "finished": 1965,
         "finishtime": 1230744947,
         "won": 2433,
-        "lost": 2109,
-        "forfeited": 502
+        "lost": 2110,
+        "forfeited": 503
     },
     "be7a79f3331042f19c07230752b26725": {
         "country": "ci",
