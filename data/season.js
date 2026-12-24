@@ -1,5 +1,5 @@
 {
-    "date": 1798117201000,
+    "date": 1798117801000,
     "players": [
         {
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
@@ -31027,22 +31027,36 @@
             "uuid": "2fe70934e7be458dba747c4ac830391c",
             "stats": {
                 "rank": 13,
-                "elo": 2430,
+                "elo": 2439,
                 "top": 2508,
                 "points": 25,
                 "pb": 377854,
-                "current": 0,
+                "current": 1,
                 "streak": 7,
-                "matches": 440,
-                "playtime": 234707143,
+                "matches": 441,
+                "playtime": 235230748,
                 "finished": 222,
                 "finishtime": 125668678,
-                "won": 255,
+                "won": 256,
                 "lost": 174,
                 "forfeited": 40
             },
             "country": null,
             "matches": [
+                {
+                    "date": 1798117415000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "BRIDGE",
+                    "result": "won",
+                    "opponent": "ed0605bc88fa411f8f1d530323efd867",
+                    "elo": 2439,
+                    "change": 9,
+                    "oelo": 2085,
+                    "ochange": -9,
+                    "time": 523605,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1798116679000,
                     "type": "VILLAGE",
@@ -55366,20 +55380,6 @@
                     "oelo": 2174,
                     "ochange": -24,
                     "time": 452012,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793797270000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "d7d0b271136647fea7398a444ab51c13",
-                    "elo": 2076,
-                    "change": -20,
-                    "oelo": 2122,
-                    "ochange": 20,
-                    "time": 531516,
                     "forfeited": false,
                     "decayed": false
                 }
