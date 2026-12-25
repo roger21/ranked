@@ -1,5 +1,5 @@
 {
-    "date": 1798201801000,
+    "date": 1798202401000,
     "players": [
         {
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
@@ -24269,22 +24269,36 @@
             "uuid": "7c92678742eb4e819f3122017697ae3d",
             "stats": {
                 "rank": 10,
-                "elo": 2514,
+                "elo": 2522,
                 "top": 2561,
                 "points": 115,
                 "pb": 372595,
-                "current": 1,
+                "current": 2,
                 "streak": 13,
-                "matches": 384,
-                "playtime": 205961209,
-                "finished": 241,
-                "finishtime": 132266855,
-                "won": 270,
+                "matches": 385,
+                "playtime": 206419630,
+                "finished": 242,
+                "finishtime": 132725276,
+                "won": 271,
                 "lost": 110,
                 "forfeited": 2
             },
             "country": "hk",
             "matches": [
+                {
+                    "date": 1798202399000,
+                    "type": "SHIPWRECK",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "0dd89d0a88244af69877bee47153db3a",
+                    "elo": 2522,
+                    "change": 8,
+                    "oelo": 2114,
+                    "ochange": -8,
+                    "time": 458421,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798201127000,
                     "type": "VILLAGE",
@@ -40116,20 +40130,6 @@
                     "time": 543261,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1793882206000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "a888602136ee48208516c4f7960ba997",
-                    "elo": 2096,
-                    "change": -21,
-                    "oelo": 2101,
-                    "ochange": 21,
-                    "time": 443777,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -54877,22 +54877,36 @@
             "uuid": "bbd1dbd2f3ed4c43b62fc7572229ee61",
             "stats": {
                 "rank": 21,
-                "elo": 2388,
+                "elo": 2403,
                 "top": 2522,
                 "points": 58,
                 "pb": 375604,
-                "current": 0,
+                "current": 1,
                 "streak": 11,
-                "matches": 854,
-                "playtime": 461304869,
-                "finished": 423,
-                "finishtime": 238222235,
-                "won": 491,
+                "matches": 855,
+                "playtime": 461986545,
+                "finished": 424,
+                "finishtime": 238903911,
+                "won": 492,
                 "lost": 351,
                 "forfeited": 40
             },
             "country": "by",
             "matches": [
+                {
+                    "date": 1798201890000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "HOUSING",
+                    "result": "won",
+                    "opponent": "9a9351160fc64abd8a0de22a97f46298",
+                    "elo": 2403,
+                    "change": 15,
+                    "oelo": 2237,
+                    "ochange": -15,
+                    "time": 681676,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798201127000,
                     "type": "VILLAGE",
