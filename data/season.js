@@ -1,5 +1,5 @@
 {
-    "date": 1798228801000,
+    "date": 1798229401000,
     "players": [
         {
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
@@ -55129,22 +55129,36 @@
             "uuid": "4cf401d7b9474756b06a653867d22fca",
             "stats": {
                 "rank": 21,
-                "elo": 2373,
+                "elo": 2385,
                 "top": 2601,
                 "points": 155,
                 "pb": 341507,
-                "current": 0,
+                "current": 1,
                 "streak": 23,
-                "matches": 857,
-                "playtime": 441875235,
+                "matches": 858,
+                "playtime": 442088996,
                 "finished": 463,
                 "finishtime": 254628630,
-                "won": 529,
+                "won": 530,
                 "lost": 317,
                 "forfeited": 93
             },
             "country": "ca",
             "matches": [
+                {
+                    "date": 1798229233000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "b5ae858c09384b79989ea305a4b5cedf",
+                    "elo": 2385,
+                    "change": 12,
+                    "oelo": 2140,
+                    "ochange": -12,
+                    "time": 213761,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1798228098000,
                     "type": "SHIPWRECK",
@@ -122854,20 +122868,6 @@
                     "oelo": 1657,
                     "ochange": 25,
                     "time": 751095,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1793909153000,
-                    "type": "SHIPWRECK",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "8f3f1ceba219490aa64a17ca7ef248ad",
-                    "elo": 1765,
-                    "change": 22,
-                    "oelo": 1789,
-                    "ochange": -22,
-                    "time": 660102,
                     "forfeited": false,
                     "decayed": false
                 }
