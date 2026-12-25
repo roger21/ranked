@@ -1,5 +1,5 @@
 {
-    "date": 1798161601000,
+    "date": 1798162201000,
     "players": [
         {
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
@@ -115524,15 +115524,15 @@
         {
             "uuid": "7665f76f431b41c6b321bea16aff913b",
             "stats": {
-                "rank": 35,
-                "elo": 2320,
+                "rank": 36,
+                "elo": 2318,
                 "top": 2518,
                 "points": 115,
                 "pb": 371864,
                 "current": 0,
                 "streak": 13,
-                "matches": 302,
-                "playtime": 164943399,
+                "matches": 303,
+                "playtime": 165562122,
                 "finished": 184,
                 "finishtime": 99728142,
                 "won": 196,
@@ -115541,6 +115541,20 @@
             },
             "country": null,
             "matches": [
+                {
+                    "date": 1798162222000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "TREASURE",
+                    "result": "draw",
+                    "opponent": "78ea25c3db9a4830ba7e78074bd6fd10",
+                    "elo": 2318,
+                    "change": -2,
+                    "oelo": 2104,
+                    "ochange": 2,
+                    "time": 618723,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1798161142000,
                     "type": "RUINED_PORTAL",
