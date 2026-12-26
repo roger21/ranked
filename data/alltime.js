@@ -2981,7 +2981,7 @@
             "9": 2172,
             "10": 2344,
             "11": 2476,
-            "12": 2488
+            "12": 2501
         },
         "points": {
             "1": 0,
@@ -2999,11 +2999,11 @@
         },
         "pb": 352809,
         "streak": 13,
-        "matches": 9584,
-        "playtime": 5987505273,
-        "finished": 3639,
-        "finishtime": 2517405163,
-        "won": 4887,
+        "matches": 9585,
+        "playtime": 5988088872,
+        "finished": 3640,
+        "finishtime": 2517988762,
+        "won": 4888,
         "lost": 4357,
         "forfeited": 881
     },
@@ -3359,7 +3359,7 @@
             "9": 1684,
             "10": 1874,
             "11": 2152,
-            "12": 2266
+            "12": 2279
         },
         "points": {
             "1": 0,
@@ -3377,11 +3377,11 @@
         },
         "pb": 461671,
         "streak": 12,
-        "matches": 3016,
-        "playtime": 1853632700,
-        "finished": 1117,
-        "finishtime": 790900550,
-        "won": 1514,
+        "matches": 3017,
+        "playtime": 1854144234,
+        "finished": 1118,
+        "finishtime": 791412084,
+        "won": 1515,
         "lost": 1349,
         "forfeited": 426
     },
@@ -6309,11 +6309,11 @@
         },
         "pb": 345484,
         "streak": 12,
-        "matches": 14605,
-        "playtime": 9149858074,
-        "finished": 5301,
-        "finishtime": 3742617471,
-        "won": 7115,
+        "matches": 14606,
+        "playtime": 9150321381,
+        "finished": 5302,
+        "finishtime": 3743080778,
+        "won": 7116,
         "lost": 6705,
         "forfeited": 1792
     },
@@ -6657,12 +6657,12 @@
         },
         "pb": 400010,
         "streak": 15,
-        "matches": 6569,
-        "playtime": 3923880030,
+        "matches": 6570,
+        "playtime": 3924463629,
         "finished": 2300,
         "finishtime": 1459864121,
         "won": 3076,
-        "lost": 2838,
+        "lost": 2839,
         "forfeited": 787
     },
     "f1611fd339b1401f84154afee3a5f14a": {
