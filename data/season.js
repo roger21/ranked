@@ -1,5 +1,5 @@
 {
-    "date": 1798357801000,
+    "date": 1798358401000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -76671,22 +76671,36 @@
             "uuid": "70eb9286e3e24153a8b37c8f884f1292",
             "stats": {
                 "rank": 24,
-                "elo": 2368,
+                "elo": 2380,
                 "top": 2563,
                 "points": 118,
                 "pb": 418084,
-                "current": 0,
+                "current": 1,
                 "streak": 14,
-                "matches": 358,
-                "playtime": 194215758,
-                "finished": 195,
-                "finishtime": 110672543,
-                "won": 230,
+                "matches": 359,
+                "playtime": 194755255,
+                "finished": 196,
+                "finishtime": 111212040,
+                "won": 231,
                 "lost": 126,
                 "forfeited": 11
             },
             "country": "ua",
             "matches": [
+                {
+                    "date": 1798358267000,
+                    "type": "SHIPWRECK",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "529c478ae270415ba12044771a99249a",
+                    "elo": 2380,
+                    "change": 12,
+                    "oelo": 2134,
+                    "ochange": -12,
+                    "time": 539497,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798357650000,
                     "type": "VILLAGE",
