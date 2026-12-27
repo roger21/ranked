@@ -1,5 +1,5 @@
 {
-    "date": 1798362001000,
+    "date": 1798362601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -150564,20 +150564,6 @@
                     "oelo": 2160,
                     "ochange": 29,
                     "time": 701742,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1794042079000,
-                    "type": "VILLAGE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "e4808bc3e1e347988cbb59b55d723e0f",
-                    "elo": 2394,
-                    "change": 9,
-                    "oelo": 2048,
-                    "ochange": -9,
-                    "time": 538647,
                     "forfeited": false,
                     "decayed": false
                 }
