@@ -1,5 +1,5 @@
 {
-    "date": 1798379401000,
+    "date": 1798380001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -12225,22 +12225,36 @@
             "uuid": "7c92678742eb4e819f3122017697ae3d",
             "stats": {
                 "rank": 6,
-                "elo": 2549,
+                "elo": 2558,
                 "top": 2593,
                 "points": 115,
                 "pb": 372595,
-                "current": 1,
+                "current": 2,
                 "streak": 13,
-                "matches": 434,
-                "playtime": 231995045,
+                "matches": 435,
+                "playtime": 232234570,
                 "finished": 272,
                 "finishtime": 148764346,
-                "won": 305,
+                "won": 306,
                 "lost": 125,
                 "forfeited": 2
             },
             "country": "hk",
             "matches": [
+                {
+                    "date": 1798379875000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "HOUSING",
+                    "result": "won",
+                    "opponent": "78a8ec9f99d34371b73decd2a78ff9b0",
+                    "elo": 2558,
+                    "change": 9,
+                    "oelo": 2203,
+                    "ochange": -9,
+                    "time": 239525,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1798318211000,
                     "type": "VILLAGE",
