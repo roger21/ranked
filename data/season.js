@@ -1,5 +1,5 @@
 {
-    "date": 1798508401000,
+    "date": 1798509001000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -57570,20 +57570,6 @@
                     "time": 502910,
                     "forfeited": false,
                     "decayed": false
-                },
-                {
-                    "date": 1794188763000,
-                    "type": "VILLAGE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "40c422d462fe45e287d74f1da77eaf3e",
-                    "elo": 2152,
-                    "change": 16,
-                    "oelo": 2022,
-                    "ochange": -16,
-                    "time": 539288,
-                    "forfeited": false,
-                    "decayed": false
                 }
             ]
         },
@@ -88594,7 +88580,7 @@
         {
             "uuid": "eb136e7e26124f8daa99e521da609135",
             "stats": {
-                "rank": 27,
+                "rank": 28,
                 "elo": 2364,
                 "top": 2445,
                 "points": 65,
@@ -93446,7 +93432,7 @@
         {
             "uuid": "2fe70934e7be458dba747c4ac830391c",
             "stats": {
-                "rank": 28,
+                "rank": 29,
                 "elo": 2353,
                 "top": 2508,
                 "points": 25,
@@ -98410,7 +98396,7 @@
         {
             "uuid": "98cea324ee714d868b2ec1627f0f5762",
             "stats": {
-                "rank": 29,
+                "rank": 30,
                 "elo": 2350,
                 "top": 2421,
                 "points": 48,
@@ -101708,23 +101694,37 @@
         {
             "uuid": "388533d5a2ad4b349a31db4738670a4b",
             "stats": {
-                "rank": 30,
-                "elo": 2349,
+                "rank": 27,
+                "elo": 2365,
                 "top": 2472,
                 "points": 49,
                 "pb": 331951,
-                "current": 0,
+                "current": 1,
                 "streak": 10,
-                "matches": 2540,
-                "playtime": 1451467556,
-                "finished": 1200,
-                "finishtime": 705041506,
-                "won": 1353,
+                "matches": 2541,
+                "playtime": 1452310765,
+                "finished": 1201,
+                "finishtime": 705884715,
+                "won": 1354,
                 "lost": 1158,
                 "forfeited": 1
             },
             "country": "se",
             "matches": [
+                {
+                    "date": 1798509027000,
+                    "type": "VILLAGE",
+                    "bastion": "HOUSING",
+                    "result": "won",
+                    "opponent": "f0103fdd182548828ba66883fdd05214",
+                    "elo": 2365,
+                    "change": 16,
+                    "oelo": 2223,
+                    "ochange": -16,
+                    "time": 843209,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798508116000,
                     "type": "RUINED_PORTAL",
