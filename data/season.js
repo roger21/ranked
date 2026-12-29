@@ -1,5 +1,5 @@
 {
-    "date": 1798533601000,
+    "date": 1798534201000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -2813,22 +2813,36 @@
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
             "stats": {
                 "rank": 2,
-                "elo": 2715,
+                "elo": 2720,
                 "top": 2733,
                 "points": 197,
                 "pb": 375933,
-                "current": 7,
+                "current": 8,
                 "streak": 19,
-                "matches": 721,
-                "playtime": 393428114,
-                "finished": 451,
-                "finishtime": 252425284,
-                "won": 499,
+                "matches": 722,
+                "playtime": 394010629,
+                "finished": 452,
+                "finishtime": 253007799,
+                "won": 500,
                 "lost": 214,
                 "forfeited": 1
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1798533954000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "BRIDGE",
+                    "result": "won",
+                    "opponent": "de8e3203f8674303ad4a2baa55a15c87",
+                    "elo": 2720,
+                    "change": 5,
+                    "oelo": 2124,
+                    "ochange": -5,
+                    "time": 582515,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798533128000,
                     "type": "SHIPWRECK",
@@ -120204,7 +120218,7 @@
         {
             "uuid": "553414a2c89b4d6b8c0ba5bd89284508",
             "stats": {
-                "rank": 32,
+                "rank": 33,
                 "elo": 2336,
                 "top": 2543,
                 "points": 148,
@@ -127464,7 +127478,7 @@
         {
             "uuid": "3fa40d15dadb46368aa72bc4827dae73",
             "stats": {
-                "rank": 33,
+                "rank": 34,
                 "elo": 2334,
                 "top": 2378,
                 "points": 48,
@@ -129698,7 +129712,7 @@
         {
             "uuid": "c32cdd142a0147dcb91771319d745194",
             "stats": {
-                "rank": 34,
+                "rank": 35,
                 "elo": 2328,
                 "top": 2350,
                 "points": 20,
@@ -131176,7 +131190,7 @@
         {
             "uuid": "0d0f007a376a462299bf23f2f713b0e5",
             "stats": {
-                "rank": 35,
+                "rank": 36,
                 "elo": 2327,
                 "top": 2503,
                 "points": 38,
@@ -134082,23 +134096,37 @@
         {
             "uuid": "70eb9286e3e24153a8b37c8f884f1292",
             "stats": {
-                "rank": 36,
-                "elo": 2324,
+                "rank": 30,
+                "elo": 2347,
                 "top": 2563,
                 "points": 118,
                 "pb": 418084,
-                "current": 1,
+                "current": 2,
                 "streak": 14,
-                "matches": 426,
-                "playtime": 228935149,
-                "finished": 223,
-                "finishtime": 127321038,
-                "won": 265,
+                "matches": 427,
+                "playtime": 229594203,
+                "finished": 224,
+                "finishtime": 127980092,
+                "won": 266,
                 "lost": 159,
                 "forfeited": 20
             },
             "country": "ua",
             "matches": [
+                {
+                    "date": 1798534255000,
+                    "type": "BURIED_TREASURE",
+                    "bastion": "HOUSING",
+                    "result": "won",
+                    "opponent": "41d79a18ef5540d6bb3d68634f06a3b1",
+                    "elo": 2347,
+                    "change": 23,
+                    "oelo": 2385,
+                    "ochange": -23,
+                    "time": 659054,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798533540000,
                     "type": "SHIPWRECK",
