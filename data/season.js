@@ -1,5 +1,5 @@
 {
-    "date": 1798528201000,
+    "date": 1798528801000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -2813,22 +2813,36 @@
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
             "stats": {
                 "rank": 2,
-                "elo": 2669,
+                "elo": 2674,
                 "top": 2733,
                 "points": 197,
                 "pb": 375933,
-                "current": 1,
+                "current": 2,
                 "streak": 19,
-                "matches": 715,
-                "playtime": 390696176,
-                "finished": 446,
-                "finishtime": 249903563,
-                "won": 493,
+                "matches": 716,
+                "playtime": 391178877,
+                "finished": 447,
+                "finishtime": 250386264,
+                "won": 494,
                 "lost": 214,
                 "forfeited": 1
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1798528684000,
+                    "type": "DESERT_TEMPLE",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "97d59e1daaa74e4094fff1c47cd091c2",
+                    "elo": 2674,
+                    "change": 5,
+                    "oelo": 2121,
+                    "ochange": -5,
+                    "time": 482701,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798527548000,
                     "type": "DESERT_TEMPLE",
