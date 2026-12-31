@@ -1,5 +1,5 @@
 {
-    "date": 1798680001000,
+    "date": 1798680601000,
     "players": [
         {
             "uuid": "635f35ee69ed4f0c94ff26ece4818956",
@@ -8924,20 +8924,6 @@
                     "oelo": 2426,
                     "ochange": 19,
                     "time": 581557,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1794360309000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "17e787d1d6374f818b294f2319db370d",
-                    "elo": 2392,
-                    "change": -27,
-                    "oelo": 2252,
-                    "ochange": 27,
-                    "time": 621354,
                     "forfeited": false,
                     "decayed": false
                 }
@@ -25323,20 +25309,6 @@
                     "ochange": -2,
                     "time": 530289,
                     "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1794360309000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "2ef2bfed3d084649b56290328970ace9",
-                    "elo": 2252,
-                    "change": 27,
-                    "oelo": 2392,
-                    "ochange": -27,
-                    "time": 621354,
-                    "forfeited": false,
                     "decayed": false
                 }
             ]
@@ -56768,23 +56740,37 @@
         {
             "uuid": "388533d5a2ad4b349a31db4738670a4b",
             "stats": {
-                "rank": 16,
-                "elo": 2441,
+                "rank": 15,
+                "elo": 2464,
                 "top": 2528,
                 "points": 49,
                 "pb": 331951,
-                "current": 0,
+                "current": 1,
                 "streak": 10,
-                "matches": 2628,
-                "playtime": 1500800125,
-                "finished": 1242,
-                "finishtime": 729007585,
-                "won": 1402,
+                "matches": 2629,
+                "playtime": 1501505604,
+                "finished": 1243,
+                "finishtime": 729713064,
+                "won": 1403,
                 "lost": 1195,
                 "forfeited": 1
             },
             "country": "se",
             "matches": [
+                {
+                    "date": 1798680629000,
+                    "type": "SHIPWRECK",
+                    "bastion": "TREASURE",
+                    "result": "won",
+                    "opponent": "3c8757790ab0400b8b9e3936e0dd535b",
+                    "elo": 2464,
+                    "change": 23,
+                    "oelo": 2514,
+                    "ochange": -23,
+                    "time": 705479,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798679713000,
                     "type": "DESERT_TEMPLE",
@@ -95976,20 +95962,6 @@
                     "time": 0,
                     "forfeited": true,
                     "decayed": true
-                },
-                {
-                    "date": 1794360500000,
-                    "type": null,
-                    "bastion": null,
-                    "result": "draw",
-                    "opponent": null,
-                    "elo": 2163,
-                    "change": -5,
-                    "oelo": 0,
-                    "ochange": 0,
-                    "time": 0,
-                    "forfeited": true,
-                    "decayed": true
                 }
             ]
         },
@@ -132441,7 +132413,7 @@
             "uuid": "c32cdd142a0147dcb91771319d745194",
             "stats": {
                 "rank": 32,
-                "elo": 2328,
+                "elo": 2323,
                 "top": 2350,
                 "points": 20,
                 "pb": 389334,
@@ -132457,6 +132429,20 @@
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1798680475000,
+                    "type": null,
+                    "bastion": null,
+                    "result": "draw",
+                    "opponent": null,
+                    "elo": 2323,
+                    "change": -5,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 0,
+                    "forfeited": true,
+                    "decayed": true
+                },
                 {
                     "date": 1798032432000,
                     "type": "BURIED_TREASURE",
