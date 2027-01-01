@@ -1218,6 +1218,7 @@
     "8b008bfca8174656bbc88049be87f320": "Autism20",
     "8b00d92c3053439c941832c0e9031a83": "Bartorino",
     "8b1a745569694e8aafab56d0acbf1ad2": "Dalex_Jestem",
+    "8b43c73eaaa849e399d7dbb83b35b3af": "NijikaVN",
     "8b57637be1b248ec920229988f54be13": "Meowfasa",
     "8b6de3393be345fdb8dcf0959f42f457": "Zislav",
     "8b7924105eab4aa6b908b18545d2f45b": "berryblend",
