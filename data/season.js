@@ -1,5 +1,5 @@
 {
-    "date": 1798882801000,
+    "date": 1798883401000,
     "players": [
         {
             "uuid": "a54e3bc4c6354b07a236b81efbcfe791",
@@ -461,22 +461,36 @@
             "uuid": "ac601ce7376f49cea7ce14cd577dac85",
             "stats": {
                 "rank": 2,
-                "elo": 1866,
+                "elo": 1877,
                 "top": 1880,
                 "points": 0,
                 "pb": 381290,
-                "current": 1,
+                "current": 2,
                 "streak": 7,
-                "matches": 43,
-                "playtime": 24175173,
-                "finished": 27,
-                "finishtime": 14724357,
-                "won": 30,
+                "matches": 44,
+                "playtime": 24801024,
+                "finished": 28,
+                "finishtime": 15350208,
+                "won": 31,
                 "lost": 10,
                 "forfeited": 0
             },
             "country": "au",
             "matches": [
+                {
+                    "date": 1798882953000,
+                    "type": "SHIPWRECK",
+                    "bastion": "STABLES",
+                    "result": "won",
+                    "opponent": "110b89416a384ba0bf37a9b6379c8206",
+                    "elo": 1877,
+                    "change": 11,
+                    "oelo": 1582,
+                    "ochange": -11,
+                    "time": 625851,
+                    "forfeited": false,
+                    "decayed": false
+                },
                 {
                     "date": 1798881197000,
                     "type": "DESERT_TEMPLE",
