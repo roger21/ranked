@@ -4581,13 +4581,13 @@
         },
         "pb": 464423,
         "streak": 11,
-        "matches": 3187,
-        "playtime": 2108688059,
+        "matches": 3188,
+        "playtime": 2109047666,
         "finished": 937,
         "finishtime": 766897483,
         "won": 1539,
-        "lost": 1442,
-        "forfeited": 646
+        "lost": 1443,
+        "forfeited": 647
     },
     "8fc93aecda5b4f699cf76694116eaf11": {
         "country": "us",
@@ -5091,11 +5091,11 @@
         },
         "pb": 394766,
         "streak": 13,
-        "matches": 8173,
-        "playtime": 4945647219,
-        "finished": 2935,
-        "finishtime": 2030491581,
-        "won": 4050,
+        "matches": 8174,
+        "playtime": 4946236325,
+        "finished": 2936,
+        "finishtime": 2031080687,
+        "won": 4051,
         "lost": 3697,
         "forfeited": 1356
     },
@@ -7598,7 +7598,7 @@
             "10": 2306,
             "11": 2056,
             "12": 2240,
-            "13": 1688
+            "13": 1706
         },
         "points": {
             "7": 0,
@@ -7611,11 +7611,11 @@
         },
         "pb": 411602,
         "streak": 9,
-        "matches": 3605,
-        "playtime": 2273585951,
-        "finished": 1415,
-        "finishtime": 940258785,
-        "won": 1774,
+        "matches": 3606,
+        "playtime": 2274121207,
+        "finished": 1416,
+        "finishtime": 940794041,
+        "won": 1775,
         "lost": 1597,
         "forfeited": 80
     },
