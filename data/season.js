@@ -1,5 +1,5 @@
 {
-    "date": 1798888201000,
+    "date": 1798888801000,
     "players": [
         {
             "uuid": "a54e3bc4c6354b07a236b81efbcfe791",
@@ -13888,15 +13888,15 @@
         {
             "uuid": "f55a7e31e65a453e941ebec79cd39992",
             "stats": {
-                "rank": 31,
-                "elo": 1665,
+                "rank": 32,
+                "elo": 1664,
                 "top": 1665,
                 "points": 0,
                 "pb": 481841,
                 "current": 1,
                 "streak": 4,
-                "matches": 19,
-                "playtime": 10545904,
+                "matches": 20,
+                "playtime": 11234021,
                 "finished": 9,
                 "finishtime": 5273042,
                 "won": 11,
@@ -13905,6 +13905,20 @@
             },
             "country": "gb",
             "matches": [
+                {
+                    "date": 1798888438000,
+                    "type": "RUINED_PORTAL",
+                    "bastion": "STABLES",
+                    "result": "draw",
+                    "opponent": "eaedd302f92047589f990b3086b1c755",
+                    "elo": 1664,
+                    "change": -1,
+                    "oelo": 0,
+                    "ochange": 0,
+                    "time": 688117,
+                    "forfeited": true,
+                    "decayed": false
+                },
                 {
                     "date": 1798887511000,
                     "type": "SHIPWRECK",
@@ -14106,7 +14120,7 @@
         {
             "uuid": "b516d1d18261467bbb6f447f0c111be7",
             "stats": {
-                "rank": 33,
+                "rank": 32,
                 "elo": 1664,
                 "top": 1664,
                 "points": 0,
@@ -14142,7 +14156,7 @@
         {
             "uuid": "40c422d462fe45e287d74f1da77eaf3e",
             "stats": {
-                "rank": 33,
+                "rank": 32,
                 "elo": 1664,
                 "top": 1664,
                 "points": 0,
@@ -14332,7 +14346,7 @@
         {
             "uuid": "05e776cf6ba44967adc596119cf73502",
             "stats": {
-                "rank": 33,
+                "rank": 32,
                 "elo": 1664,
                 "top": 1748,
                 "points": 0,
