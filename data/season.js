@@ -1,5 +1,5 @@
 {
-    "date": 1798878001000,
+    "date": 1798878601000,
     "players": [
         {
             "uuid": "a54e3bc4c6354b07a236b81efbcfe791",
@@ -11930,171 +11930,9 @@
             ]
         },
         {
-            "uuid": "3da9e8cec2d348f781a98d095b1d0325",
-            "stats": {
-                "rank": 29,
-                "elo": 1671,
-                "top": 1671,
-                "points": 0,
-                "pb": 493035,
-                "current": 2,
-                "streak": 2,
-                "matches": 14,
-                "playtime": 7853825,
-                "finished": 6,
-                "finishtime": 3319530,
-                "won": 7,
-                "lost": 6,
-                "forfeited": 0
-            },
-            "country": "ax",
-            "matches": [
-                {
-                    "date": 1798877319000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "8997e412debd47619aa26ea1d8917813",
-                    "elo": 1671,
-                    "change": 18,
-                    "oelo": 1569,
-                    "ochange": -18,
-                    "time": 493035,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1798876450000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "HOUSING",
-                    "result": "won",
-                    "opponent": "1a709bc2947b4e3f8b4d590b95b7b0bc",
-                    "elo": 1653,
-                    "change": 18,
-                    "oelo": 1567,
-                    "ochange": -18,
-                    "time": 503453,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1798875887000,
-                    "type": "DESERT_TEMPLE",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "2ef2bfed3d084649b56290328970ace9",
-                    "elo": 1635,
-                    "change": -15,
-                    "oelo": 1798,
-                    "ochange": 15,
-                    "time": 557955,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1798875234000,
-                    "type": "RUINED_PORTAL",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "71de4c40d1c14ff99e74d1eff926dba6",
-                    "elo": 1650,
-                    "change": 19,
-                    "oelo": 1572,
-                    "ochange": -19,
-                    "time": 432171,
-                    "forfeited": true,
-                    "decayed": false
-                },
-                {
-                    "date": 1798874725000,
-                    "type": "VILLAGE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "f3536149644341a0a9cc1dda74893367",
-                    "elo": 1631,
-                    "change": 18,
-                    "oelo": 1549,
-                    "ochange": -18,
-                    "time": 651593,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1798874019000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "HOUSING",
-                    "result": "lost",
-                    "opponent": "2ef2bfed3d084649b56290328970ace9",
-                    "elo": 1613,
-                    "change": -16,
-                    "oelo": 1770,
-                    "ochange": 16,
-                    "time": 584774,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1798873117000,
-                    "type": "VILLAGE",
-                    "bastion": "STABLES",
-                    "result": "won",
-                    "opponent": "0771b6d3405c474ea63aba593ed1c9fa",
-                    "elo": 1629,
-                    "change": 19,
-                    "oelo": 1552,
-                    "ochange": -19,
-                    "time": 575774,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1798872485000,
-                    "type": "VILLAGE",
-                    "bastion": "STABLES",
-                    "result": "lost",
-                    "opponent": "3f5c1a674bf64e7b82eb19eaa548e407",
-                    "elo": 1610,
-                    "change": -22,
-                    "oelo": 1611,
-                    "ochange": 22,
-                    "time": 811611,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1798871617000,
-                    "type": "SHIPWRECK",
-                    "bastion": "TREASURE",
-                    "result": "lost",
-                    "opponent": "0562802e736e47c581b2ef095e2ed067",
-                    "elo": 1632,
-                    "change": -17,
-                    "oelo": 1746,
-                    "ochange": 17,
-                    "time": 484137,
-                    "forfeited": false,
-                    "decayed": false
-                },
-                {
-                    "date": 1798871067000,
-                    "type": "BURIED_TREASURE",
-                    "bastion": "BRIDGE",
-                    "result": "won",
-                    "opponent": "350579d3e06341a0997ac47a91f2ac98",
-                    "elo": 1649,
-                    "change": 17,
-                    "oelo": 1518,
-                    "ochange": -17,
-                    "time": 578434,
-                    "forfeited": false,
-                    "decayed": false
-                }
-            ]
-        },
-        {
             "uuid": "aa756a8da9784c16b9496f5f5fcaba09",
             "stats": {
-                "rank": 30,
+                "rank": 29,
                 "elo": 1670,
                 "top": 1683,
                 "points": 0,
@@ -12550,7 +12388,7 @@
         {
             "uuid": "f46d61a9833640e0b24fadc7edaa1e1d",
             "stats": {
-                "rank": 30,
+                "rank": 29,
                 "elo": 1670,
                 "top": 1670,
                 "points": 0,
@@ -13146,7 +12984,7 @@
         {
             "uuid": "addd890764404097b3f12acdde2adf33",
             "stats": {
-                "rank": 32,
+                "rank": 31,
                 "elo": 1665,
                 "top": 1686,
                 "points": 0,
@@ -13742,7 +13580,7 @@
         {
             "uuid": "b516d1d18261467bbb6f447f0c111be7",
             "stats": {
-                "rank": 33,
+                "rank": 32,
                 "elo": 1664,
                 "top": 1664,
                 "points": 0,
@@ -13778,7 +13616,7 @@
         {
             "uuid": "05e776cf6ba44967adc596119cf73502",
             "stats": {
-                "rank": 33,
+                "rank": 32,
                 "elo": 1664,
                 "top": 1748,
                 "points": 0,
@@ -14080,7 +13918,7 @@
         {
             "uuid": "78a8ec9f99d34371b73decd2a78ff9b0",
             "stats": {
-                "rank": 35,
+                "rank": 34,
                 "elo": 1663,
                 "top": 1663,
                 "points": 0,
@@ -14354,7 +14192,7 @@
         {
             "uuid": "2e8569c8363b4ec9bb53d20d143b3348",
             "stats": {
-                "rank": 36,
+                "rank": 35,
                 "elo": 1660,
                 "top": 1679,
                 "points": 0,
@@ -14558,7 +14396,7 @@
         {
             "uuid": "37e378a50afe41aa9a91139d524a7ba0",
             "stats": {
-                "rank": 37,
+                "rank": 36,
                 "elo": 1659,
                 "top": 1659,
                 "points": 0,
@@ -14594,7 +14432,7 @@
         {
             "uuid": "c0ee21f8d5904827b57349507ae2721b",
             "stats": {
-                "rank": 38,
+                "rank": 37,
                 "elo": 1658,
                 "top": 1658,
                 "points": 0,
@@ -14658,7 +14496,7 @@
         {
             "uuid": "d7d0b271136647fea7398a444ab51c13",
             "stats": {
-                "rank": 38,
+                "rank": 37,
                 "elo": 1658,
                 "top": 1658,
                 "points": 0,
@@ -14750,7 +14588,7 @@
         {
             "uuid": "c1da1862d37b4c9db6a214885cc359b7",
             "stats": {
-                "rank": 38,
+                "rank": 37,
                 "elo": 1658,
                 "top": 1658,
                 "points": 0,
@@ -15024,7 +14862,7 @@
         {
             "uuid": "253b53d832ab4bafb5ee0308d5164ccf",
             "stats": {
-                "rank": 41,
+                "rank": 40,
                 "elo": 1656,
                 "top": 1656,
                 "points": 0,
@@ -15045,7 +14883,7 @@
         {
             "uuid": "64858295eb754646b03caead840391a2",
             "stats": {
-                "rank": 41,
+                "rank": 40,
                 "elo": 1656,
                 "top": 1682,
                 "points": 0,
@@ -15249,7 +15087,7 @@
         {
             "uuid": "070d5851c46a4a2da91e6ddfdb741d7f",
             "stats": {
-                "rank": 43,
+                "rank": 42,
                 "elo": 1654,
                 "top": 1682,
                 "points": 0,
@@ -15929,7 +15767,7 @@
         {
             "uuid": "71c9bd85da3549c28e70e981debcd40e",
             "stats": {
-                "rank": 43,
+                "rank": 42,
                 "elo": 1654,
                 "top": 1679,
                 "points": 0,
@@ -16049,7 +15887,7 @@
         {
             "uuid": "038fe3bb31df443bba2c4184bbdb19aa",
             "stats": {
-                "rank": 45,
+                "rank": 44,
                 "elo": 1653,
                 "top": 1689,
                 "points": 0,
@@ -16183,7 +16021,7 @@
         {
             "uuid": "138dea690f95487f84589ca6b511f066",
             "stats": {
-                "rank": 45,
+                "rank": 44,
                 "elo": 1653,
                 "top": 1653,
                 "points": 0,
@@ -16401,7 +16239,7 @@
         {
             "uuid": "a888602136ee48208516c4f7960ba997",
             "stats": {
-                "rank": 45,
+                "rank": 44,
                 "elo": 1653,
                 "top": 1653,
                 "points": 0,
@@ -16703,7 +16541,7 @@
         {
             "uuid": "9589914cf31a420bbcb07cd0768eec28",
             "stats": {
-                "rank": 48,
+                "rank": 47,
                 "elo": 1651,
                 "top": 1651,
                 "points": 0,
@@ -16753,7 +16591,7 @@
         {
             "uuid": "93da9b032ca246deab4f19594a1c4261",
             "stats": {
-                "rank": 49,
+                "rank": 48,
                 "elo": 1650,
                 "top": 1650,
                 "points": 0,
@@ -16957,7 +16795,7 @@
         {
             "uuid": "afee11f6ce2f4c6ab25a3b011127e71d",
             "stats": {
-                "rank": 49,
+                "rank": 48,
                 "elo": 1650,
                 "top": 1650,
                 "points": 0,
@@ -17059,6 +16897,27 @@
                     "decayed": false
                 }
             ]
+        },
+        {
+            "uuid": "9649236873db4cb9b7bdc2dae693ed39",
+            "stats": {
+                "rank": 50,
+                "elo": 1649,
+                "top": 1649,
+                "points": 0,
+                "pb": 478174,
+                "current": 2,
+                "streak": 2,
+                "matches": 4,
+                "playtime": 2053368,
+                "finished": 3,
+                "finishtime": 1536138,
+                "won": 3,
+                "lost": 1,
+                "forfeited": 0
+            },
+            "country": "jp",
+            "matches": []
         }
     ]
 }
